@@ -129,3 +129,16 @@ Stores currently available ingredient stock.
 3. Recipe information calculates required ingredient quantities.
 4. Inventory information identifies ingredient shortages.
 5. The agent generates a station-wise kitchen preparation plan.
+6. The agent generates a station-wise preparation list to help kitchen staff prepare the required quantities and reduce food waste and stock shortages.
+
+## Dataset Summary
+
+| Dataset | Number of Records |
+|---|---:|
+| dishes | 5 |
+| sales | 450 |
+| ingredients | 6 |
+| recipes | 11 |
+| inventory | 6 |
+
+All datasets are synthetic and created for testing the Kitchen Prep Forecast Agent.
