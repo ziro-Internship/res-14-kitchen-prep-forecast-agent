@@ -1,0 +1,37 @@
+[
+  {
+    "dish_id": "D001",
+    "dish_name": "Chicken Biryani",
+    "station": "Biryani Station",
+    "selling_price_inr": 180,
+    "is_available": true
+  },
+  {
+    "dish_id": "D002",
+    "dish_name": "Paneer Biryani",
+    "station": "Biryani Station",
+    "selling_price_inr": 160,
+    "is_available": true
+  },
+  {
+    "dish_id": "D003",
+    "dish_name": "Veg Fried Rice",
+    "station": "Main Course",
+    "selling_price_inr": 120,
+    "is_available": true
+  },
+  {
+    "dish_id": "D004",
+    "dish_name": "Chicken 65",
+    "station": "Starter Station",
+    "selling_price_inr": 150,
+    "is_available": true
+  },
+  {
+    "dish_id": "D005",
+    "dish_name": "Paneer Butter Masala",
+    "station": "Curry Station",
+    "selling_price_inr": 190,
+    "is_available": true
+  }
+]

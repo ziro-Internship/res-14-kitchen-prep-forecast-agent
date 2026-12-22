@@ -1,61 +1,153 @@
-# <Agent ID> · <Agent name>
+# RES-14 · Kitchen Prep Forecast Agent
 
-> One line: what this agent does and who it helps.
+An AI-powered restaurant kitchen planning agent that forecasts tomorrow's dish demand and generates station-wise food preparation plans to reduce food waste and stock-outs.
 
 Built in the **Ziro.digital 20-Day Agent Internship**.
 
 ## Who uses it
-<Who the users are and the problem they face today. Full detail in PROBLEM.md.>
+
+This agent is designed for restaurant managers, head chefs, kitchen supervisors, and inventory managers in small and medium-sized restaurants and cafes.
+
+It helps users who currently depend on manual sales analysis and experience-based food preparation planning.
+
+See [PROBLEM.md](PROBLEM.md) for complete user details and requirements.
 
 ## What it does
-- <Thing 1>
-- <Thing 2>
-- <Thing 3>
+
+- Analyses historical restaurant sales data.
+- Forecasts the next day's demand for each menu item.
+- Calculates ingredient requirements using recipe data.
+- Generates station-wise kitchen preparation lists.
+- Checks available inventory and identifies potential shortages.
+- Provides AI-powered kitchen planning recommendations.
 
 ## How it works
-<Short explanation + the graph diagram from DESIGN.md.>
 
+The agent follows a structured workflow:
+
+1. Load historical sales, menu, recipe, and inventory data.
+2. Analyse sales patterns and forecast dish demand.
+3. Calculate ingredient requirements.
+4. Compare requirements against available stock.
+5. Generate station-wise preparation tasks.
+6. Present recommendations for manager review.
+
+```text
+START
+  |
+Load Restaurant Data
+  |
+Forecast Dish Demand
+  |
+Calculate Ingredients
+  |
+Check Inventory
+  |
+Generate Station-wise Prep List
+  |
+Manager Review
+  |
+END
 ```
-START -> agent -> (tool call?) -> approval -> tools -> agent -> END
-```
+
+The detailed agent architecture will be documented in [DESIGN.md](DESIGN.md).
 
 ## Run it
+
+Create and activate a Python virtual environment:
+
 ```bash
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-cp .env.example .env            # add your model + key (optional: works offline without)
-python scripts/generate_data.py --rows 200
-python -m app.graph             # chat in the terminal
-uvicorn app.api:app --reload    # or run the API on http://localhost:8000
+python -m venv .venv
 ```
 
-## Tests and evals
+Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+Install project dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Configure environment variables using `.env.example` if required.
+
+Generate synthetic sample data:
+
+```bash
+python scripts/generate_data.py --rows 200
+```
+
+Run the agent:
+
+```bash
+python -m app.graph
+```
+
+Start the API:
+
+```bash
+uvicorn app.api:app --reload
+```
+
+API address: http://localhost:8000
+
+## Tests and evaluations
+
+Run tests:
+
 ```bash
 pytest -q
-python evals/run_evals.py       # writes evals/report.md
 ```
 
-## Deploy
+Run agent evaluations:
+
+```bash
+python evals/run_evals.py
+```
+
+## Deployment
+
+Run using Docker Compose:
+
 ```bash
 docker compose up --build
 ```
-Live demo: <link> · Demo video: <link>
+
+Live demo: To be added.
+
+Demo video: To be added.
 
 ## Repo map
-| Path | What | Day |
-|---|---|---|
-| `PROBLEM.md` | Users, pain, user stories | 2 |
-| `DATA_SCHEMA.md` | Tables, fields, sample rows | 3 |
-| `scripts/generate_data.py`, `data/`, `DATA_CARD.md` | Synthetic data | 4 |
-| `DESIGN.md` | Graph diagram, state, tools, approvals | 5 |
-| `app/tools/` + `tests/` | Tools with tests | 6-7 |
-| `app/prompts/`, `app/llm.py` | Prompts and model | 8 |
-| `app/graph.py`, `app/state.py` | The agent graph | 9-11 |
-| `app/api.py` | Channel / API | 12 |
-| `EVALS.md`, `evals/` | Test conversations and pass rate | 14-15 |
-| `Dockerfile`, `docker-compose.yml` | Deploy | 16 |
-| `ADOPTION.md`, `config/client.yaml` | Adoption kit | 17 |
 
-## Rules
-- Never commit `.env`, API keys or real people's data.
-- Risky actions (messages, payments) wait for a human "yes".
+| Path | Purpose |
+|---|---|
+| `PROBLEM.md` | Users, pain points, and user stories |
+| `DATA_SCHEMA.md` | Data tables and relationships |
+| `scripts/` | Synthetic data generation |
+| `data/` | Sample datasets |
+| `DATA_CARD.md` | Dataset documentation |
+| `DESIGN.md` | Agent architecture and workflow |
+| `app/tools/` | Agent tools |
+| `app/prompts/` | AI prompts |
+| `app/llm.py` | Language model configuration |
+| `app/graph.py` | Agent workflow |
+| `app/state.py` | Agent state |
+| `app/api.py` | API endpoints |
+| `tests/` | Automated tests |
+| `evals/` | Agent evaluation |
+| `config/` | Project configuration |
+
+## Safety and data rules
+
+- Use synthetic data for development and testing.
+- Never commit `.env` files or API keys.
+- Never upload real customer or personal information.
+- Require human approval before risky or irreversible actions.
+- Treat inventory and preparation recommendations as suggestions for manager review.
+
+## Project status
+
+Currently in development as part of the Ziro.digital 20-Day Agent Internship.

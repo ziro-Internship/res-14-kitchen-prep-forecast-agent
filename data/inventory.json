@@ -1,0 +1,38 @@
+[
+  {
+    "inventory_id": "INV001",
+    "ingredient_id": "I001",
+    "available_quantity": 20,
+    "unit": "kg"
+  },
+  {
+    "inventory_id": "INV002",
+    "ingredient_id": "I002",
+    "available_quantity": 8,
+    "unit": "kg"
+  },
+  {
+    "inventory_id": "INV003",
+    "ingredient_id": "I003",
+    "available_quantity": 5,
+    "unit": "kg"
+  },
+  {
+    "inventory_id": "INV004",
+    "ingredient_id": "I004",
+    "available_quantity": 15,
+    "unit": "litre"
+  },
+  {
+    "inventory_id": "INV005",
+    "ingredient_id": "I005",
+    "available_quantity": 10,
+    "unit": "kg"
+  },
+  {
+    "inventory_id": "INV006",
+    "ingredient_id": "I006",
+    "available_quantity": 6,
+    "unit": "kg"
+  }
+]

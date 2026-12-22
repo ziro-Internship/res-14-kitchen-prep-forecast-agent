@@ -1,0 +1,32 @@
+[
+  {
+    "ingredient_id": "I001",
+    "ingredient_name": "Basmati Rice",
+    "unit": "kg"
+  },
+  {
+    "ingredient_id": "I002",
+    "ingredient_name": "Chicken",
+    "unit": "kg"
+  },
+  {
+    "ingredient_id": "I003",
+    "ingredient_name": "Paneer",
+    "unit": "kg"
+  },
+  {
+    "ingredient_id": "I004",
+    "ingredient_name": "Cooking Oil",
+    "unit": "litre"
+  },
+  {
+    "ingredient_id": "I005",
+    "ingredient_name": "Onion",
+    "unit": "kg"
+  },
+  {
+    "ingredient_id": "I006",
+    "ingredient_name": "Tomato",
+    "unit": "kg"
+  }
+]

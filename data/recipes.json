@@ -1,0 +1,79 @@
+[
+  {
+    "recipe_id": "R001",
+    "dish_id": "D001",
+    "ingredient_id": "I001",
+    "quantity_per_portion": 0.15,
+    "unit": "kg"
+  },
+  {
+    "recipe_id": "R002",
+    "dish_id": "D001",
+    "ingredient_id": "I002",
+    "quantity_per_portion": 0.12,
+    "unit": "kg"
+  },
+  {
+    "recipe_id": "R003",
+    "dish_id": "D001",
+    "ingredient_id": "I004",
+    "quantity_per_portion": 0.02,
+    "unit": "litre"
+  },
+  {
+    "recipe_id": "R004",
+    "dish_id": "D002",
+    "ingredient_id": "I001",
+    "quantity_per_portion": 0.15,
+    "unit": "kg"
+  },
+  {
+    "recipe_id": "R005",
+    "dish_id": "D002",
+    "ingredient_id": "I003",
+    "quantity_per_portion": 0.1,
+    "unit": "kg"
+  },
+  {
+    "recipe_id": "R006",
+    "dish_id": "D003",
+    "ingredient_id": "I001",
+    "quantity_per_portion": 0.12,
+    "unit": "kg"
+  },
+  {
+    "recipe_id": "R007",
+    "dish_id": "D003",
+    "ingredient_id": "I004",
+    "quantity_per_portion": 0.02,
+    "unit": "litre"
+  },
+  {
+    "recipe_id": "R008",
+    "dish_id": "D004",
+    "ingredient_id": "I002",
+    "quantity_per_portion": 0.15,
+    "unit": "kg"
+  },
+  {
+    "recipe_id": "R009",
+    "dish_id": "D004",
+    "ingredient_id": "I004",
+    "quantity_per_portion": 0.03,
+    "unit": "litre"
+  },
+  {
+    "recipe_id": "R010",
+    "dish_id": "D005",
+    "ingredient_id": "I003",
+    "quantity_per_portion": 0.12,
+    "unit": "kg"
+  },
+  {
+    "recipe_id": "R011",
+    "dish_id": "D005",
+    "ingredient_id": "I006",
+    "quantity_per_portion": 0.08,
+    "unit": "kg"
+  }
+]
