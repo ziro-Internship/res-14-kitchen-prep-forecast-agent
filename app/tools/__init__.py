@@ -8,9 +8,9 @@ from app.tools.restaurant_tools import (
     calculate_ingredients,
     check_inventory,
     generate_prep_list,
+    create_purchase_request,
 )
 
-# All tools available to the LangGraph agent.
 TOOLS = [
     lookup_record,
     send_message,
@@ -18,7 +18,11 @@ TOOLS = [
     calculate_ingredients,
     check_inventory,
     generate_prep_list,
+    create_purchase_request,
 ]
 
-# Tools that require human approval before execution.
-NEEDS_APPROVAL = {"send_message"}
+# Risky actions must receive human approval.
+NEEDS_APPROVAL = {
+    "send_message",
+    "create_purchase_request",
+}

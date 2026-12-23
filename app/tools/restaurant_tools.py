@@ -136,3 +136,29 @@ def generate_prep_list() -> str:
         })
 
     return json.dumps(dict(prep_list), indent=2)
+
+
+@tool
+def create_purchase_request() -> str:
+    """Create a demo purchase request for ingredients with shortages. Requires human approval."""
+    inventory_status = json.loads(check_inventory.invoke({}))
+
+    purchase_items = [
+        {
+            "ingredient_name": item["ingredient_name"],
+            "quantity": item["shortage_quantity"],
+            "unit": item["unit"],
+        }
+        for item in inventory_status
+        if item["shortage_quantity"] > 0
+    ]
+
+    if not purchase_items:
+        return "No purchase required. All ingredients have sufficient stock."
+
+    return json.dumps({
+        "status": "DEMO_PURCHASE_REQUEST_CREATED",
+        "items": purchase_items,
+        "message": "Demo only. No real purchase has been made."
+    }, indent=2)
+

@@ -1,2701 +1,2701 @@
 [
   {
     "sale_id": "S00001",
-    "sale_date": "2026-09-23",
+    "sale_date": "2026-09-24",
     "dish_id": "D001",
     "quantity_sold": 50
   },
   {
     "sale_id": "S00002",
-    "sale_date": "2026-09-23",
+    "sale_date": "2026-09-24",
     "dish_id": "D002",
     "quantity_sold": 17
   },
   {
     "sale_id": "S00003",
-    "sale_date": "2026-09-23",
+    "sale_date": "2026-09-24",
     "dish_id": "D003",
     "quantity_sold": 11
   },
   {
     "sale_id": "S00004",
-    "sale_date": "2026-09-23",
+    "sale_date": "2026-09-24",
     "dish_id": "D004",
     "quantity_sold": 27
   },
   {
     "sale_id": "S00005",
-    "sale_date": "2026-09-23",
+    "sale_date": "2026-09-24",
     "dish_id": "D005",
     "quantity_sold": 25
   },
   {
     "sale_id": "S00006",
-    "sale_date": "2026-09-24",
+    "sale_date": "2026-09-25",
     "dish_id": "D001",
     "quantity_sold": 24
   },
   {
     "sale_id": "S00007",
-    "sale_date": "2026-09-24",
+    "sale_date": "2026-09-25",
     "dish_id": "D002",
     "quantity_sold": 18
   },
   {
     "sale_id": "S00008",
-    "sale_date": "2026-09-24",
+    "sale_date": "2026-09-25",
     "dish_id": "D003",
     "quantity_sold": 16
   },
   {
     "sale_id": "S00009",
-    "sale_date": "2026-09-24",
+    "sale_date": "2026-09-25",
     "dish_id": "D004",
     "quantity_sold": 53
   },
   {
     "sale_id": "S00010",
-    "sale_date": "2026-09-24",
+    "sale_date": "2026-09-25",
     "dish_id": "D005",
     "quantity_sold": 44
   },
   {
     "sale_id": "S00011",
-    "sale_date": "2026-09-25",
+    "sale_date": "2026-09-26",
     "dish_id": "D001",
-    "quantity_sold": 15
+    "quantity_sold": 18
   },
   {
     "sale_id": "S00012",
-    "sale_date": "2026-09-25",
+    "sale_date": "2026-09-26",
     "dish_id": "D002",
-    "quantity_sold": 47
+    "quantity_sold": 56
   },
   {
     "sale_id": "S00013",
-    "sale_date": "2026-09-25",
+    "sale_date": "2026-09-26",
     "dish_id": "D003",
-    "quantity_sold": 37
+    "quantity_sold": 44
   },
   {
     "sale_id": "S00014",
-    "sale_date": "2026-09-25",
+    "sale_date": "2026-09-26",
     "dish_id": "D004",
-    "quantity_sold": 12
+    "quantity_sold": 14
   },
   {
     "sale_id": "S00015",
-    "sale_date": "2026-09-25",
+    "sale_date": "2026-09-26",
     "dish_id": "D005",
-    "quantity_sold": 11
+    "quantity_sold": 13
   },
   {
     "sale_id": "S00016",
-    "sale_date": "2026-09-26",
+    "sale_date": "2026-09-27",
     "dish_id": "D001",
     "quantity_sold": 18
   },
   {
     "sale_id": "S00017",
-    "sale_date": "2026-09-26",
+    "sale_date": "2026-09-27",
     "dish_id": "D002",
     "quantity_sold": 27
   },
   {
     "sale_id": "S00018",
-    "sale_date": "2026-09-26",
+    "sale_date": "2026-09-27",
     "dish_id": "D003",
     "quantity_sold": 28
   },
   {
     "sale_id": "S00019",
-    "sale_date": "2026-09-26",
+    "sale_date": "2026-09-27",
     "dish_id": "D004",
     "quantity_sold": 50
   },
   {
     "sale_id": "S00020",
-    "sale_date": "2026-09-26",
+    "sale_date": "2026-09-27",
     "dish_id": "D005",
     "quantity_sold": 57
   },
   {
     "sale_id": "S00021",
-    "sale_date": "2026-09-27",
+    "sale_date": "2026-09-28",
     "dish_id": "D001",
-    "quantity_sold": 13
+    "quantity_sold": 11
   },
   {
     "sale_id": "S00022",
-    "sale_date": "2026-09-27",
+    "sale_date": "2026-09-28",
     "dish_id": "D002",
-    "quantity_sold": 54
+    "quantity_sold": 45
   },
   {
     "sale_id": "S00023",
-    "sale_date": "2026-09-27",
+    "sale_date": "2026-09-28",
     "dish_id": "D003",
-    "quantity_sold": 26
+    "quantity_sold": 22
   },
   {
     "sale_id": "S00024",
-    "sale_date": "2026-09-27",
+    "sale_date": "2026-09-28",
     "dish_id": "D004",
-    "quantity_sold": 66
+    "quantity_sold": 55
   },
   {
     "sale_id": "S00025",
-    "sale_date": "2026-09-27",
+    "sale_date": "2026-09-28",
     "dish_id": "D005",
-    "quantity_sold": 61
+    "quantity_sold": 51
   },
   {
     "sale_id": "S00026",
-    "sale_date": "2026-09-28",
+    "sale_date": "2026-09-29",
     "dish_id": "D001",
     "quantity_sold": 54
   },
   {
     "sale_id": "S00027",
-    "sale_date": "2026-09-28",
+    "sale_date": "2026-09-29",
     "dish_id": "D002",
     "quantity_sold": 44
   },
   {
     "sale_id": "S00028",
-    "sale_date": "2026-09-28",
+    "sale_date": "2026-09-29",
     "dish_id": "D003",
     "quantity_sold": 36
   },
   {
     "sale_id": "S00029",
-    "sale_date": "2026-09-28",
+    "sale_date": "2026-09-29",
     "dish_id": "D004",
     "quantity_sold": 24
   },
   {
     "sale_id": "S00030",
-    "sale_date": "2026-09-28",
+    "sale_date": "2026-09-29",
     "dish_id": "D005",
     "quantity_sold": 38
   },
   {
     "sale_id": "S00031",
-    "sale_date": "2026-09-29",
+    "sale_date": "2026-09-30",
     "dish_id": "D001",
     "quantity_sold": 47
   },
   {
     "sale_id": "S00032",
-    "sale_date": "2026-09-29",
+    "sale_date": "2026-09-30",
     "dish_id": "D002",
     "quantity_sold": 27
   },
   {
     "sale_id": "S00033",
-    "sale_date": "2026-09-29",
+    "sale_date": "2026-09-30",
     "dish_id": "D003",
     "quantity_sold": 10
   },
   {
     "sale_id": "S00034",
-    "sale_date": "2026-09-29",
+    "sale_date": "2026-09-30",
     "dish_id": "D004",
     "quantity_sold": 20
   },
   {
     "sale_id": "S00035",
-    "sale_date": "2026-09-29",
+    "sale_date": "2026-09-30",
     "dish_id": "D005",
     "quantity_sold": 54
   },
   {
     "sale_id": "S00036",
-    "sale_date": "2026-09-30",
+    "sale_date": "2026-10-01",
     "dish_id": "D001",
     "quantity_sold": 37
   },
   {
     "sale_id": "S00037",
-    "sale_date": "2026-09-30",
+    "sale_date": "2026-10-01",
     "dish_id": "D002",
     "quantity_sold": 31
   },
   {
     "sale_id": "S00038",
-    "sale_date": "2026-09-30",
+    "sale_date": "2026-10-01",
     "dish_id": "D003",
     "quantity_sold": 27
   },
   {
     "sale_id": "S00039",
-    "sale_date": "2026-09-30",
+    "sale_date": "2026-10-01",
     "dish_id": "D004",
     "quantity_sold": 19
   },
   {
     "sale_id": "S00040",
-    "sale_date": "2026-09-30",
+    "sale_date": "2026-10-01",
     "dish_id": "D005",
     "quantity_sold": 23
   },
   {
     "sale_id": "S00041",
-    "sale_date": "2026-10-01",
+    "sale_date": "2026-10-02",
     "dish_id": "D001",
     "quantity_sold": 31
   },
   {
     "sale_id": "S00042",
-    "sale_date": "2026-10-01",
+    "sale_date": "2026-10-02",
     "dish_id": "D002",
     "quantity_sold": 16
   },
   {
     "sale_id": "S00043",
-    "sale_date": "2026-10-01",
+    "sale_date": "2026-10-02",
     "dish_id": "D003",
     "quantity_sold": 15
   },
   {
     "sale_id": "S00044",
-    "sale_date": "2026-10-01",
+    "sale_date": "2026-10-02",
     "dish_id": "D004",
     "quantity_sold": 34
   },
   {
     "sale_id": "S00045",
-    "sale_date": "2026-10-01",
+    "sale_date": "2026-10-02",
     "dish_id": "D005",
     "quantity_sold": 16
   },
   {
     "sale_id": "S00046",
-    "sale_date": "2026-10-02",
+    "sale_date": "2026-10-03",
     "dish_id": "D001",
-    "quantity_sold": 32
+    "quantity_sold": 38
   },
   {
     "sale_id": "S00047",
-    "sale_date": "2026-10-02",
+    "sale_date": "2026-10-03",
     "dish_id": "D002",
-    "quantity_sold": 32
+    "quantity_sold": 38
   },
   {
     "sale_id": "S00048",
-    "sale_date": "2026-10-02",
+    "sale_date": "2026-10-03",
     "dish_id": "D003",
-    "quantity_sold": 48
+    "quantity_sold": 57
   },
   {
     "sale_id": "S00049",
-    "sale_date": "2026-10-02",
+    "sale_date": "2026-10-03",
     "dish_id": "D004",
-    "quantity_sold": 26
+    "quantity_sold": 31
   },
   {
     "sale_id": "S00050",
-    "sale_date": "2026-10-02",
+    "sale_date": "2026-10-03",
     "dish_id": "D005",
-    "quantity_sold": 12
+    "quantity_sold": 14
   },
   {
     "sale_id": "S00051",
-    "sale_date": "2026-10-03",
+    "sale_date": "2026-10-04",
     "dish_id": "D001",
     "quantity_sold": 46
   },
   {
     "sale_id": "S00052",
-    "sale_date": "2026-10-03",
+    "sale_date": "2026-10-04",
     "dish_id": "D002",
     "quantity_sold": 52
   },
   {
     "sale_id": "S00053",
-    "sale_date": "2026-10-03",
+    "sale_date": "2026-10-04",
     "dish_id": "D003",
     "quantity_sold": 20
   },
   {
     "sale_id": "S00054",
-    "sale_date": "2026-10-03",
+    "sale_date": "2026-10-04",
     "dish_id": "D004",
     "quantity_sold": 40
   },
   {
     "sale_id": "S00055",
-    "sale_date": "2026-10-03",
+    "sale_date": "2026-10-04",
     "dish_id": "D005",
     "quantity_sold": 18
   },
   {
     "sale_id": "S00056",
-    "sale_date": "2026-10-04",
+    "sale_date": "2026-10-05",
     "dish_id": "D001",
-    "quantity_sold": 54
+    "quantity_sold": 45
   },
   {
     "sale_id": "S00057",
-    "sale_date": "2026-10-04",
+    "sale_date": "2026-10-05",
     "dish_id": "D002",
-    "quantity_sold": 33
+    "quantity_sold": 28
   },
   {
     "sale_id": "S00058",
-    "sale_date": "2026-10-04",
+    "sale_date": "2026-10-05",
     "dish_id": "D003",
-    "quantity_sold": 60
+    "quantity_sold": 50
   },
   {
     "sale_id": "S00059",
-    "sale_date": "2026-10-04",
+    "sale_date": "2026-10-05",
     "dish_id": "D004",
-    "quantity_sold": 58
+    "quantity_sold": 49
   },
   {
     "sale_id": "S00060",
-    "sale_date": "2026-10-04",
+    "sale_date": "2026-10-05",
     "dish_id": "D005",
-    "quantity_sold": 39
+    "quantity_sold": 33
   },
   {
     "sale_id": "S00061",
-    "sale_date": "2026-10-05",
+    "sale_date": "2026-10-06",
     "dish_id": "D001",
     "quantity_sold": 46
   },
   {
     "sale_id": "S00062",
-    "sale_date": "2026-10-05",
+    "sale_date": "2026-10-06",
     "dish_id": "D002",
     "quantity_sold": 22
   },
   {
     "sale_id": "S00063",
-    "sale_date": "2026-10-05",
+    "sale_date": "2026-10-06",
     "dish_id": "D003",
     "quantity_sold": 55
   },
   {
     "sale_id": "S00064",
-    "sale_date": "2026-10-05",
+    "sale_date": "2026-10-06",
     "dish_id": "D004",
     "quantity_sold": 14
   },
   {
     "sale_id": "S00065",
-    "sale_date": "2026-10-05",
+    "sale_date": "2026-10-06",
     "dish_id": "D005",
     "quantity_sold": 12
   },
   {
     "sale_id": "S00066",
-    "sale_date": "2026-10-06",
+    "sale_date": "2026-10-07",
     "dish_id": "D001",
     "quantity_sold": 52
   },
   {
     "sale_id": "S00067",
-    "sale_date": "2026-10-06",
+    "sale_date": "2026-10-07",
     "dish_id": "D002",
     "quantity_sold": 24
   },
   {
     "sale_id": "S00068",
-    "sale_date": "2026-10-06",
+    "sale_date": "2026-10-07",
     "dish_id": "D003",
     "quantity_sold": 28
   },
   {
     "sale_id": "S00069",
-    "sale_date": "2026-10-06",
+    "sale_date": "2026-10-07",
     "dish_id": "D004",
     "quantity_sold": 15
   },
   {
     "sale_id": "S00070",
-    "sale_date": "2026-10-06",
+    "sale_date": "2026-10-07",
     "dish_id": "D005",
     "quantity_sold": 24
   },
   {
     "sale_id": "S00071",
-    "sale_date": "2026-10-07",
+    "sale_date": "2026-10-08",
     "dish_id": "D001",
     "quantity_sold": 16
   },
   {
     "sale_id": "S00072",
-    "sale_date": "2026-10-07",
+    "sale_date": "2026-10-08",
     "dish_id": "D002",
     "quantity_sold": 34
   },
   {
     "sale_id": "S00073",
-    "sale_date": "2026-10-07",
+    "sale_date": "2026-10-08",
     "dish_id": "D003",
     "quantity_sold": 27
   },
   {
     "sale_id": "S00074",
-    "sale_date": "2026-10-07",
+    "sale_date": "2026-10-08",
     "dish_id": "D004",
     "quantity_sold": 39
   },
   {
     "sale_id": "S00075",
-    "sale_date": "2026-10-07",
+    "sale_date": "2026-10-08",
     "dish_id": "D005",
     "quantity_sold": 50
   },
   {
     "sale_id": "S00076",
-    "sale_date": "2026-10-08",
+    "sale_date": "2026-10-09",
     "dish_id": "D001",
     "quantity_sold": 33
   },
   {
     "sale_id": "S00077",
-    "sale_date": "2026-10-08",
+    "sale_date": "2026-10-09",
     "dish_id": "D002",
     "quantity_sold": 20
   },
   {
     "sale_id": "S00078",
-    "sale_date": "2026-10-08",
+    "sale_date": "2026-10-09",
     "dish_id": "D003",
     "quantity_sold": 33
   },
   {
     "sale_id": "S00079",
-    "sale_date": "2026-10-08",
+    "sale_date": "2026-10-09",
     "dish_id": "D004",
     "quantity_sold": 32
   },
   {
     "sale_id": "S00080",
-    "sale_date": "2026-10-08",
+    "sale_date": "2026-10-09",
     "dish_id": "D005",
     "quantity_sold": 23
   },
   {
     "sale_id": "S00081",
-    "sale_date": "2026-10-09",
+    "sale_date": "2026-10-10",
     "dish_id": "D001",
-    "quantity_sold": 52
+    "quantity_sold": 62
   },
   {
     "sale_id": "S00082",
-    "sale_date": "2026-10-09",
+    "sale_date": "2026-10-10",
     "dish_id": "D002",
-    "quantity_sold": 27
+    "quantity_sold": 32
   },
   {
     "sale_id": "S00083",
-    "sale_date": "2026-10-09",
+    "sale_date": "2026-10-10",
     "dish_id": "D003",
-    "quantity_sold": 54
+    "quantity_sold": 64
   },
   {
     "sale_id": "S00084",
-    "sale_date": "2026-10-09",
+    "sale_date": "2026-10-10",
     "dish_id": "D004",
-    "quantity_sold": 53
+    "quantity_sold": 63
   },
   {
     "sale_id": "S00085",
-    "sale_date": "2026-10-09",
+    "sale_date": "2026-10-10",
     "dish_id": "D005",
-    "quantity_sold": 51
+    "quantity_sold": 61
   },
   {
     "sale_id": "S00086",
-    "sale_date": "2026-10-10",
+    "sale_date": "2026-10-11",
     "dish_id": "D001",
     "quantity_sold": 16
   },
   {
     "sale_id": "S00087",
-    "sale_date": "2026-10-10",
+    "sale_date": "2026-10-11",
     "dish_id": "D002",
     "quantity_sold": 57
   },
   {
     "sale_id": "S00088",
-    "sale_date": "2026-10-10",
+    "sale_date": "2026-10-11",
     "dish_id": "D003",
     "quantity_sold": 60
   },
   {
     "sale_id": "S00089",
-    "sale_date": "2026-10-10",
+    "sale_date": "2026-10-11",
     "dish_id": "D004",
     "quantity_sold": 24
   },
   {
     "sale_id": "S00090",
-    "sale_date": "2026-10-10",
+    "sale_date": "2026-10-11",
     "dish_id": "D005",
     "quantity_sold": 52
   },
   {
     "sale_id": "S00091",
-    "sale_date": "2026-10-11",
+    "sale_date": "2026-10-12",
     "dish_id": "D001",
-    "quantity_sold": 30
+    "quantity_sold": 25
   },
   {
     "sale_id": "S00092",
-    "sale_date": "2026-10-11",
+    "sale_date": "2026-10-12",
     "dish_id": "D002",
-    "quantity_sold": 24
+    "quantity_sold": 20
   },
   {
     "sale_id": "S00093",
-    "sale_date": "2026-10-11",
+    "sale_date": "2026-10-12",
     "dish_id": "D003",
-    "quantity_sold": 46
+    "quantity_sold": 39
   },
   {
     "sale_id": "S00094",
-    "sale_date": "2026-10-11",
+    "sale_date": "2026-10-12",
     "dish_id": "D004",
-    "quantity_sold": 40
+    "quantity_sold": 34
   },
   {
     "sale_id": "S00095",
-    "sale_date": "2026-10-11",
+    "sale_date": "2026-10-12",
     "dish_id": "D005",
-    "quantity_sold": 32
+    "quantity_sold": 27
   },
   {
     "sale_id": "S00096",
-    "sale_date": "2026-10-12",
+    "sale_date": "2026-10-13",
     "dish_id": "D001",
     "quantity_sold": 50
   },
   {
     "sale_id": "S00097",
-    "sale_date": "2026-10-12",
+    "sale_date": "2026-10-13",
     "dish_id": "D002",
     "quantity_sold": 54
   },
   {
     "sale_id": "S00098",
-    "sale_date": "2026-10-12",
+    "sale_date": "2026-10-13",
     "dish_id": "D003",
     "quantity_sold": 45
   },
   {
     "sale_id": "S00099",
-    "sale_date": "2026-10-12",
+    "sale_date": "2026-10-13",
     "dish_id": "D004",
     "quantity_sold": 24
   },
   {
     "sale_id": "S00100",
-    "sale_date": "2026-10-12",
+    "sale_date": "2026-10-13",
     "dish_id": "D005",
     "quantity_sold": 53
   },
   {
     "sale_id": "S00101",
-    "sale_date": "2026-10-13",
+    "sale_date": "2026-10-14",
     "dish_id": "D001",
     "quantity_sold": 30
   },
   {
     "sale_id": "S00102",
-    "sale_date": "2026-10-13",
+    "sale_date": "2026-10-14",
     "dish_id": "D002",
     "quantity_sold": 13
   },
   {
     "sale_id": "S00103",
-    "sale_date": "2026-10-13",
+    "sale_date": "2026-10-14",
     "dish_id": "D003",
     "quantity_sold": 24
   },
   {
     "sale_id": "S00104",
-    "sale_date": "2026-10-13",
+    "sale_date": "2026-10-14",
     "dish_id": "D004",
     "quantity_sold": 12
   },
   {
     "sale_id": "S00105",
-    "sale_date": "2026-10-13",
+    "sale_date": "2026-10-14",
     "dish_id": "D005",
     "quantity_sold": 30
   },
   {
     "sale_id": "S00106",
-    "sale_date": "2026-10-14",
+    "sale_date": "2026-10-15",
     "dish_id": "D001",
     "quantity_sold": 35
   },
   {
     "sale_id": "S00107",
-    "sale_date": "2026-10-14",
+    "sale_date": "2026-10-15",
     "dish_id": "D002",
     "quantity_sold": 27
   },
   {
     "sale_id": "S00108",
-    "sale_date": "2026-10-14",
+    "sale_date": "2026-10-15",
     "dish_id": "D003",
     "quantity_sold": 14
   },
   {
     "sale_id": "S00109",
-    "sale_date": "2026-10-14",
+    "sale_date": "2026-10-15",
     "dish_id": "D004",
     "quantity_sold": 23
   },
   {
     "sale_id": "S00110",
-    "sale_date": "2026-10-14",
+    "sale_date": "2026-10-15",
     "dish_id": "D005",
     "quantity_sold": 46
   },
   {
     "sale_id": "S00111",
-    "sale_date": "2026-10-15",
+    "sale_date": "2026-10-16",
     "dish_id": "D001",
     "quantity_sold": 55
   },
   {
     "sale_id": "S00112",
-    "sale_date": "2026-10-15",
+    "sale_date": "2026-10-16",
     "dish_id": "D002",
     "quantity_sold": 30
   },
   {
     "sale_id": "S00113",
-    "sale_date": "2026-10-15",
+    "sale_date": "2026-10-16",
     "dish_id": "D003",
     "quantity_sold": 23
   },
   {
     "sale_id": "S00114",
-    "sale_date": "2026-10-15",
+    "sale_date": "2026-10-16",
     "dish_id": "D004",
     "quantity_sold": 51
   },
   {
     "sale_id": "S00115",
-    "sale_date": "2026-10-15",
+    "sale_date": "2026-10-16",
     "dish_id": "D005",
     "quantity_sold": 41
   },
   {
     "sale_id": "S00116",
-    "sale_date": "2026-10-16",
+    "sale_date": "2026-10-17",
     "dish_id": "D001",
-    "quantity_sold": 35
+    "quantity_sold": 42
   },
   {
     "sale_id": "S00117",
-    "sale_date": "2026-10-16",
+    "sale_date": "2026-10-17",
     "dish_id": "D002",
-    "quantity_sold": 51
+    "quantity_sold": 61
   },
   {
     "sale_id": "S00118",
-    "sale_date": "2026-10-16",
+    "sale_date": "2026-10-17",
     "dish_id": "D003",
-    "quantity_sold": 39
+    "quantity_sold": 46
   },
   {
     "sale_id": "S00119",
-    "sale_date": "2026-10-16",
+    "sale_date": "2026-10-17",
     "dish_id": "D004",
-    "quantity_sold": 19
+    "quantity_sold": 22
   },
   {
     "sale_id": "S00120",
-    "sale_date": "2026-10-16",
+    "sale_date": "2026-10-17",
     "dish_id": "D005",
-    "quantity_sold": 26
+    "quantity_sold": 31
   },
   {
     "sale_id": "S00121",
-    "sale_date": "2026-10-17",
+    "sale_date": "2026-10-18",
     "dish_id": "D001",
     "quantity_sold": 21
   },
   {
     "sale_id": "S00122",
-    "sale_date": "2026-10-17",
+    "sale_date": "2026-10-18",
     "dish_id": "D002",
     "quantity_sold": 30
   },
   {
     "sale_id": "S00123",
-    "sale_date": "2026-10-17",
+    "sale_date": "2026-10-18",
     "dish_id": "D003",
     "quantity_sold": 54
   },
   {
     "sale_id": "S00124",
-    "sale_date": "2026-10-17",
+    "sale_date": "2026-10-18",
     "dish_id": "D004",
     "quantity_sold": 52
   },
   {
     "sale_id": "S00125",
-    "sale_date": "2026-10-17",
+    "sale_date": "2026-10-18",
     "dish_id": "D005",
     "quantity_sold": 31
   },
   {
     "sale_id": "S00126",
-    "sale_date": "2026-10-18",
+    "sale_date": "2026-10-19",
     "dish_id": "D001",
-    "quantity_sold": 56
+    "quantity_sold": 47
   },
   {
     "sale_id": "S00127",
-    "sale_date": "2026-10-18",
+    "sale_date": "2026-10-19",
     "dish_id": "D002",
-    "quantity_sold": 44
+    "quantity_sold": 37
   },
   {
     "sale_id": "S00128",
-    "sale_date": "2026-10-18",
+    "sale_date": "2026-10-19",
     "dish_id": "D003",
-    "quantity_sold": 56
+    "quantity_sold": 47
   },
   {
     "sale_id": "S00129",
-    "sale_date": "2026-10-18",
+    "sale_date": "2026-10-19",
     "dish_id": "D004",
-    "quantity_sold": 42
+    "quantity_sold": 35
   },
   {
     "sale_id": "S00130",
-    "sale_date": "2026-10-18",
+    "sale_date": "2026-10-19",
     "dish_id": "D005",
-    "quantity_sold": 39
+    "quantity_sold": 33
   },
   {
     "sale_id": "S00131",
-    "sale_date": "2026-10-19",
+    "sale_date": "2026-10-20",
     "dish_id": "D001",
     "quantity_sold": 24
   },
   {
     "sale_id": "S00132",
-    "sale_date": "2026-10-19",
+    "sale_date": "2026-10-20",
     "dish_id": "D002",
     "quantity_sold": 18
   },
   {
     "sale_id": "S00133",
-    "sale_date": "2026-10-19",
+    "sale_date": "2026-10-20",
     "dish_id": "D003",
     "quantity_sold": 42
   },
   {
     "sale_id": "S00134",
-    "sale_date": "2026-10-19",
+    "sale_date": "2026-10-20",
     "dish_id": "D004",
     "quantity_sold": 41
   },
   {
     "sale_id": "S00135",
-    "sale_date": "2026-10-19",
+    "sale_date": "2026-10-20",
     "dish_id": "D005",
     "quantity_sold": 15
   },
   {
     "sale_id": "S00136",
-    "sale_date": "2026-10-20",
+    "sale_date": "2026-10-21",
     "dish_id": "D001",
     "quantity_sold": 13
   },
   {
     "sale_id": "S00137",
-    "sale_date": "2026-10-20",
+    "sale_date": "2026-10-21",
     "dish_id": "D002",
     "quantity_sold": 17
   },
   {
     "sale_id": "S00138",
-    "sale_date": "2026-10-20",
+    "sale_date": "2026-10-21",
     "dish_id": "D003",
     "quantity_sold": 19
   },
   {
     "sale_id": "S00139",
-    "sale_date": "2026-10-20",
+    "sale_date": "2026-10-21",
     "dish_id": "D004",
     "quantity_sold": 50
   },
   {
     "sale_id": "S00140",
-    "sale_date": "2026-10-20",
+    "sale_date": "2026-10-21",
     "dish_id": "D005",
     "quantity_sold": 20
   },
   {
     "sale_id": "S00141",
-    "sale_date": "2026-10-21",
+    "sale_date": "2026-10-22",
     "dish_id": "D001",
     "quantity_sold": 53
   },
   {
     "sale_id": "S00142",
-    "sale_date": "2026-10-21",
+    "sale_date": "2026-10-22",
     "dish_id": "D002",
     "quantity_sold": 37
   },
   {
     "sale_id": "S00143",
-    "sale_date": "2026-10-21",
+    "sale_date": "2026-10-22",
     "dish_id": "D003",
     "quantity_sold": 48
   },
   {
     "sale_id": "S00144",
-    "sale_date": "2026-10-21",
+    "sale_date": "2026-10-22",
     "dish_id": "D004",
     "quantity_sold": 14
   },
   {
     "sale_id": "S00145",
-    "sale_date": "2026-10-21",
+    "sale_date": "2026-10-22",
     "dish_id": "D005",
     "quantity_sold": 34
   },
   {
     "sale_id": "S00146",
-    "sale_date": "2026-10-22",
+    "sale_date": "2026-10-23",
     "dish_id": "D001",
     "quantity_sold": 34
   },
   {
     "sale_id": "S00147",
-    "sale_date": "2026-10-22",
+    "sale_date": "2026-10-23",
     "dish_id": "D002",
     "quantity_sold": 48
   },
   {
     "sale_id": "S00148",
-    "sale_date": "2026-10-22",
+    "sale_date": "2026-10-23",
     "dish_id": "D003",
     "quantity_sold": 39
   },
   {
     "sale_id": "S00149",
-    "sale_date": "2026-10-22",
+    "sale_date": "2026-10-23",
     "dish_id": "D004",
     "quantity_sold": 43
   },
   {
     "sale_id": "S00150",
-    "sale_date": "2026-10-22",
+    "sale_date": "2026-10-23",
     "dish_id": "D005",
     "quantity_sold": 26
   },
   {
     "sale_id": "S00151",
-    "sale_date": "2026-10-23",
+    "sale_date": "2026-10-24",
     "dish_id": "D001",
-    "quantity_sold": 45
+    "quantity_sold": 54
   },
   {
     "sale_id": "S00152",
-    "sale_date": "2026-10-23",
+    "sale_date": "2026-10-24",
     "dish_id": "D002",
-    "quantity_sold": 10
+    "quantity_sold": 12
   },
   {
     "sale_id": "S00153",
-    "sale_date": "2026-10-23",
+    "sale_date": "2026-10-24",
     "dish_id": "D003",
-    "quantity_sold": 53
+    "quantity_sold": 63
   },
   {
     "sale_id": "S00154",
-    "sale_date": "2026-10-23",
+    "sale_date": "2026-10-24",
     "dish_id": "D004",
-    "quantity_sold": 17
+    "quantity_sold": 20
   },
   {
     "sale_id": "S00155",
-    "sale_date": "2026-10-23",
+    "sale_date": "2026-10-24",
     "dish_id": "D005",
-    "quantity_sold": 53
+    "quantity_sold": 63
   },
   {
     "sale_id": "S00156",
-    "sale_date": "2026-10-24",
+    "sale_date": "2026-10-25",
     "dish_id": "D001",
     "quantity_sold": 52
   },
   {
     "sale_id": "S00157",
-    "sale_date": "2026-10-24",
+    "sale_date": "2026-10-25",
     "dish_id": "D002",
     "quantity_sold": 32
   },
   {
     "sale_id": "S00158",
-    "sale_date": "2026-10-24",
+    "sale_date": "2026-10-25",
     "dish_id": "D003",
     "quantity_sold": 61
   },
   {
     "sale_id": "S00159",
-    "sale_date": "2026-10-24",
+    "sale_date": "2026-10-25",
     "dish_id": "D004",
     "quantity_sold": 37
   },
   {
     "sale_id": "S00160",
-    "sale_date": "2026-10-24",
+    "sale_date": "2026-10-25",
     "dish_id": "D005",
     "quantity_sold": 20
   },
   {
     "sale_id": "S00161",
-    "sale_date": "2026-10-25",
+    "sale_date": "2026-10-26",
     "dish_id": "D001",
-    "quantity_sold": 33
+    "quantity_sold": 28
   },
   {
     "sale_id": "S00162",
-    "sale_date": "2026-10-25",
+    "sale_date": "2026-10-26",
     "dish_id": "D002",
-    "quantity_sold": 44
+    "quantity_sold": 37
   },
   {
     "sale_id": "S00163",
-    "sale_date": "2026-10-25",
+    "sale_date": "2026-10-26",
     "dish_id": "D003",
-    "quantity_sold": 24
+    "quantity_sold": 20
   },
   {
     "sale_id": "S00164",
-    "sale_date": "2026-10-25",
+    "sale_date": "2026-10-26",
     "dish_id": "D004",
-    "quantity_sold": 46
+    "quantity_sold": 39
   },
   {
     "sale_id": "S00165",
-    "sale_date": "2026-10-25",
+    "sale_date": "2026-10-26",
     "dish_id": "D005",
-    "quantity_sold": 12
+    "quantity_sold": 10
   },
   {
     "sale_id": "S00166",
-    "sale_date": "2026-10-26",
+    "sale_date": "2026-10-27",
     "dish_id": "D001",
     "quantity_sold": 26
   },
   {
     "sale_id": "S00167",
-    "sale_date": "2026-10-26",
+    "sale_date": "2026-10-27",
     "dish_id": "D002",
     "quantity_sold": 42
   },
   {
     "sale_id": "S00168",
-    "sale_date": "2026-10-26",
+    "sale_date": "2026-10-27",
     "dish_id": "D003",
     "quantity_sold": 21
   },
   {
     "sale_id": "S00169",
-    "sale_date": "2026-10-26",
+    "sale_date": "2026-10-27",
     "dish_id": "D004",
     "quantity_sold": 42
   },
   {
     "sale_id": "S00170",
-    "sale_date": "2026-10-26",
+    "sale_date": "2026-10-27",
     "dish_id": "D005",
     "quantity_sold": 16
   },
   {
     "sale_id": "S00171",
-    "sale_date": "2026-10-27",
+    "sale_date": "2026-10-28",
     "dish_id": "D001",
     "quantity_sold": 50
   },
   {
     "sale_id": "S00172",
-    "sale_date": "2026-10-27",
+    "sale_date": "2026-10-28",
     "dish_id": "D002",
     "quantity_sold": 29
   },
   {
     "sale_id": "S00173",
-    "sale_date": "2026-10-27",
+    "sale_date": "2026-10-28",
     "dish_id": "D003",
     "quantity_sold": 50
   },
   {
     "sale_id": "S00174",
-    "sale_date": "2026-10-27",
+    "sale_date": "2026-10-28",
     "dish_id": "D004",
     "quantity_sold": 42
   },
   {
     "sale_id": "S00175",
-    "sale_date": "2026-10-27",
+    "sale_date": "2026-10-28",
     "dish_id": "D005",
     "quantity_sold": 48
   },
   {
     "sale_id": "S00176",
-    "sale_date": "2026-10-28",
+    "sale_date": "2026-10-29",
     "dish_id": "D001",
     "quantity_sold": 22
   },
   {
     "sale_id": "S00177",
-    "sale_date": "2026-10-28",
+    "sale_date": "2026-10-29",
     "dish_id": "D002",
     "quantity_sold": 19
   },
   {
     "sale_id": "S00178",
-    "sale_date": "2026-10-28",
+    "sale_date": "2026-10-29",
     "dish_id": "D003",
     "quantity_sold": 33
   },
   {
     "sale_id": "S00179",
-    "sale_date": "2026-10-28",
+    "sale_date": "2026-10-29",
     "dish_id": "D004",
     "quantity_sold": 20
   },
   {
     "sale_id": "S00180",
-    "sale_date": "2026-10-28",
+    "sale_date": "2026-10-29",
     "dish_id": "D005",
     "quantity_sold": 44
   },
   {
     "sale_id": "S00181",
-    "sale_date": "2026-10-29",
+    "sale_date": "2026-10-30",
     "dish_id": "D001",
     "quantity_sold": 43
   },
   {
     "sale_id": "S00182",
-    "sale_date": "2026-10-29",
+    "sale_date": "2026-10-30",
     "dish_id": "D002",
     "quantity_sold": 10
   },
   {
     "sale_id": "S00183",
-    "sale_date": "2026-10-29",
+    "sale_date": "2026-10-30",
     "dish_id": "D003",
     "quantity_sold": 48
   },
   {
     "sale_id": "S00184",
-    "sale_date": "2026-10-29",
+    "sale_date": "2026-10-30",
     "dish_id": "D004",
     "quantity_sold": 30
   },
   {
     "sale_id": "S00185",
-    "sale_date": "2026-10-29",
+    "sale_date": "2026-10-30",
     "dish_id": "D005",
     "quantity_sold": 41
   },
   {
     "sale_id": "S00186",
-    "sale_date": "2026-10-30",
+    "sale_date": "2026-10-31",
     "dish_id": "D001",
-    "quantity_sold": 11
+    "quantity_sold": 13
   },
   {
     "sale_id": "S00187",
-    "sale_date": "2026-10-30",
+    "sale_date": "2026-10-31",
     "dish_id": "D002",
-    "quantity_sold": 17
+    "quantity_sold": 20
   },
   {
     "sale_id": "S00188",
-    "sale_date": "2026-10-30",
+    "sale_date": "2026-10-31",
     "dish_id": "D003",
-    "quantity_sold": 33
+    "quantity_sold": 39
   },
   {
     "sale_id": "S00189",
-    "sale_date": "2026-10-30",
+    "sale_date": "2026-10-31",
     "dish_id": "D004",
-    "quantity_sold": 29
+    "quantity_sold": 34
   },
   {
     "sale_id": "S00190",
-    "sale_date": "2026-10-30",
+    "sale_date": "2026-10-31",
     "dish_id": "D005",
-    "quantity_sold": 25
+    "quantity_sold": 30
   },
   {
     "sale_id": "S00191",
-    "sale_date": "2026-10-31",
+    "sale_date": "2026-11-01",
     "dish_id": "D001",
     "quantity_sold": 15
   },
   {
     "sale_id": "S00192",
-    "sale_date": "2026-10-31",
+    "sale_date": "2026-11-01",
     "dish_id": "D002",
     "quantity_sold": 30
   },
   {
     "sale_id": "S00193",
-    "sale_date": "2026-10-31",
+    "sale_date": "2026-11-01",
     "dish_id": "D003",
     "quantity_sold": 55
   },
   {
     "sale_id": "S00194",
-    "sale_date": "2026-10-31",
+    "sale_date": "2026-11-01",
     "dish_id": "D004",
     "quantity_sold": 18
   },
   {
     "sale_id": "S00195",
-    "sale_date": "2026-10-31",
+    "sale_date": "2026-11-01",
     "dish_id": "D005",
     "quantity_sold": 18
   },
   {
     "sale_id": "S00196",
-    "sale_date": "2026-11-01",
+    "sale_date": "2026-11-02",
     "dish_id": "D001",
-    "quantity_sold": 49
+    "quantity_sold": 41
   },
   {
     "sale_id": "S00197",
-    "sale_date": "2026-11-01",
+    "sale_date": "2026-11-02",
     "dish_id": "D002",
-    "quantity_sold": 16
+    "quantity_sold": 14
   },
   {
     "sale_id": "S00198",
-    "sale_date": "2026-11-01",
+    "sale_date": "2026-11-02",
     "dish_id": "D003",
-    "quantity_sold": 52
+    "quantity_sold": 44
   },
   {
     "sale_id": "S00199",
-    "sale_date": "2026-11-01",
+    "sale_date": "2026-11-02",
     "dish_id": "D004",
-    "quantity_sold": 21
+    "quantity_sold": 18
   },
   {
     "sale_id": "S00200",
-    "sale_date": "2026-11-01",
+    "sale_date": "2026-11-02",
     "dish_id": "D005",
-    "quantity_sold": 21
+    "quantity_sold": 18
   },
   {
     "sale_id": "S00201",
-    "sale_date": "2026-11-02",
+    "sale_date": "2026-11-03",
     "dish_id": "D001",
     "quantity_sold": 52
   },
   {
     "sale_id": "S00202",
-    "sale_date": "2026-11-02",
+    "sale_date": "2026-11-03",
     "dish_id": "D002",
     "quantity_sold": 40
   },
   {
     "sale_id": "S00203",
-    "sale_date": "2026-11-02",
+    "sale_date": "2026-11-03",
     "dish_id": "D003",
     "quantity_sold": 45
   },
   {
     "sale_id": "S00204",
-    "sale_date": "2026-11-02",
+    "sale_date": "2026-11-03",
     "dish_id": "D004",
     "quantity_sold": 20
   },
   {
     "sale_id": "S00205",
-    "sale_date": "2026-11-02",
+    "sale_date": "2026-11-03",
     "dish_id": "D005",
     "quantity_sold": 26
   },
   {
     "sale_id": "S00206",
-    "sale_date": "2026-11-03",
+    "sale_date": "2026-11-04",
     "dish_id": "D001",
     "quantity_sold": 43
   },
   {
     "sale_id": "S00207",
-    "sale_date": "2026-11-03",
+    "sale_date": "2026-11-04",
     "dish_id": "D002",
     "quantity_sold": 48
   },
   {
     "sale_id": "S00208",
-    "sale_date": "2026-11-03",
+    "sale_date": "2026-11-04",
     "dish_id": "D003",
     "quantity_sold": 37
   },
   {
     "sale_id": "S00209",
-    "sale_date": "2026-11-03",
+    "sale_date": "2026-11-04",
     "dish_id": "D004",
     "quantity_sold": 23
   },
   {
     "sale_id": "S00210",
-    "sale_date": "2026-11-03",
+    "sale_date": "2026-11-04",
     "dish_id": "D005",
     "quantity_sold": 44
   },
   {
     "sale_id": "S00211",
-    "sale_date": "2026-11-04",
+    "sale_date": "2026-11-05",
     "dish_id": "D001",
     "quantity_sold": 54
   },
   {
     "sale_id": "S00212",
-    "sale_date": "2026-11-04",
+    "sale_date": "2026-11-05",
     "dish_id": "D002",
     "quantity_sold": 22
   },
   {
     "sale_id": "S00213",
-    "sale_date": "2026-11-04",
+    "sale_date": "2026-11-05",
     "dish_id": "D003",
     "quantity_sold": 55
   },
   {
     "sale_id": "S00214",
-    "sale_date": "2026-11-04",
+    "sale_date": "2026-11-05",
     "dish_id": "D004",
     "quantity_sold": 29
   },
   {
     "sale_id": "S00215",
-    "sale_date": "2026-11-04",
+    "sale_date": "2026-11-05",
     "dish_id": "D005",
     "quantity_sold": 35
   },
   {
     "sale_id": "S00216",
-    "sale_date": "2026-11-05",
+    "sale_date": "2026-11-06",
     "dish_id": "D001",
     "quantity_sold": 52
   },
   {
     "sale_id": "S00217",
-    "sale_date": "2026-11-05",
+    "sale_date": "2026-11-06",
     "dish_id": "D002",
     "quantity_sold": 51
   },
   {
     "sale_id": "S00218",
-    "sale_date": "2026-11-05",
+    "sale_date": "2026-11-06",
     "dish_id": "D003",
     "quantity_sold": 33
   },
   {
     "sale_id": "S00219",
-    "sale_date": "2026-11-05",
+    "sale_date": "2026-11-06",
     "dish_id": "D004",
     "quantity_sold": 38
   },
   {
     "sale_id": "S00220",
-    "sale_date": "2026-11-05",
+    "sale_date": "2026-11-06",
     "dish_id": "D005",
     "quantity_sold": 43
   },
   {
     "sale_id": "S00221",
-    "sale_date": "2026-11-06",
+    "sale_date": "2026-11-07",
     "dish_id": "D001",
-    "quantity_sold": 38
+    "quantity_sold": 45
   },
   {
     "sale_id": "S00222",
-    "sale_date": "2026-11-06",
+    "sale_date": "2026-11-07",
     "dish_id": "D002",
-    "quantity_sold": 17
+    "quantity_sold": 20
   },
   {
     "sale_id": "S00223",
-    "sale_date": "2026-11-06",
+    "sale_date": "2026-11-07",
     "dish_id": "D003",
-    "quantity_sold": 25
+    "quantity_sold": 30
   },
   {
     "sale_id": "S00224",
-    "sale_date": "2026-11-06",
+    "sale_date": "2026-11-07",
     "dish_id": "D004",
-    "quantity_sold": 24
+    "quantity_sold": 28
   },
   {
     "sale_id": "S00225",
-    "sale_date": "2026-11-06",
+    "sale_date": "2026-11-07",
     "dish_id": "D005",
-    "quantity_sold": 14
+    "quantity_sold": 16
   },
   {
     "sale_id": "S00226",
-    "sale_date": "2026-11-07",
+    "sale_date": "2026-11-08",
     "dish_id": "D001",
     "quantity_sold": 37
   },
   {
     "sale_id": "S00227",
-    "sale_date": "2026-11-07",
+    "sale_date": "2026-11-08",
     "dish_id": "D002",
     "quantity_sold": 13
   },
   {
     "sale_id": "S00228",
-    "sale_date": "2026-11-07",
+    "sale_date": "2026-11-08",
     "dish_id": "D003",
     "quantity_sold": 56
   },
   {
     "sale_id": "S00229",
-    "sale_date": "2026-11-07",
+    "sale_date": "2026-11-08",
     "dish_id": "D004",
     "quantity_sold": 54
   },
   {
     "sale_id": "S00230",
-    "sale_date": "2026-11-07",
+    "sale_date": "2026-11-08",
     "dish_id": "D005",
     "quantity_sold": 28
   },
   {
     "sale_id": "S00231",
-    "sale_date": "2026-11-08",
+    "sale_date": "2026-11-09",
     "dish_id": "D001",
-    "quantity_sold": 56
+    "quantity_sold": 47
   },
   {
     "sale_id": "S00232",
-    "sale_date": "2026-11-08",
+    "sale_date": "2026-11-09",
     "dish_id": "D002",
-    "quantity_sold": 28
+    "quantity_sold": 24
   },
   {
     "sale_id": "S00233",
-    "sale_date": "2026-11-08",
+    "sale_date": "2026-11-09",
     "dish_id": "D003",
-    "quantity_sold": 12
+    "quantity_sold": 10
   },
   {
     "sale_id": "S00234",
-    "sale_date": "2026-11-08",
+    "sale_date": "2026-11-09",
     "dish_id": "D004",
-    "quantity_sold": 16
+    "quantity_sold": 14
   },
   {
     "sale_id": "S00235",
-    "sale_date": "2026-11-08",
+    "sale_date": "2026-11-09",
     "dish_id": "D005",
-    "quantity_sold": 66
+    "quantity_sold": 55
   },
   {
     "sale_id": "S00236",
-    "sale_date": "2026-11-09",
+    "sale_date": "2026-11-10",
     "dish_id": "D001",
     "quantity_sold": 50
   },
   {
     "sale_id": "S00237",
-    "sale_date": "2026-11-09",
+    "sale_date": "2026-11-10",
     "dish_id": "D002",
     "quantity_sold": 13
   },
   {
     "sale_id": "S00238",
-    "sale_date": "2026-11-09",
+    "sale_date": "2026-11-10",
     "dish_id": "D003",
     "quantity_sold": 24
   },
   {
     "sale_id": "S00239",
-    "sale_date": "2026-11-09",
+    "sale_date": "2026-11-10",
     "dish_id": "D004",
     "quantity_sold": 14
   },
   {
     "sale_id": "S00240",
-    "sale_date": "2026-11-09",
+    "sale_date": "2026-11-10",
     "dish_id": "D005",
     "quantity_sold": 12
   },
   {
     "sale_id": "S00241",
-    "sale_date": "2026-11-10",
+    "sale_date": "2026-11-11",
     "dish_id": "D001",
     "quantity_sold": 31
   },
   {
     "sale_id": "S00242",
-    "sale_date": "2026-11-10",
+    "sale_date": "2026-11-11",
     "dish_id": "D002",
     "quantity_sold": 14
   },
   {
     "sale_id": "S00243",
-    "sale_date": "2026-11-10",
+    "sale_date": "2026-11-11",
     "dish_id": "D003",
     "quantity_sold": 42
   },
   {
     "sale_id": "S00244",
-    "sale_date": "2026-11-10",
+    "sale_date": "2026-11-11",
     "dish_id": "D004",
     "quantity_sold": 25
   },
   {
     "sale_id": "S00245",
-    "sale_date": "2026-11-10",
+    "sale_date": "2026-11-11",
     "dish_id": "D005",
     "quantity_sold": 27
   },
   {
     "sale_id": "S00246",
-    "sale_date": "2026-11-11",
+    "sale_date": "2026-11-12",
     "dish_id": "D001",
     "quantity_sold": 52
   },
   {
     "sale_id": "S00247",
-    "sale_date": "2026-11-11",
+    "sale_date": "2026-11-12",
     "dish_id": "D002",
     "quantity_sold": 41
   },
   {
     "sale_id": "S00248",
-    "sale_date": "2026-11-11",
+    "sale_date": "2026-11-12",
     "dish_id": "D003",
     "quantity_sold": 23
   },
   {
     "sale_id": "S00249",
-    "sale_date": "2026-11-11",
+    "sale_date": "2026-11-12",
     "dish_id": "D004",
     "quantity_sold": 44
   },
   {
     "sale_id": "S00250",
-    "sale_date": "2026-11-11",
+    "sale_date": "2026-11-12",
     "dish_id": "D005",
     "quantity_sold": 18
   },
   {
     "sale_id": "S00251",
-    "sale_date": "2026-11-12",
+    "sale_date": "2026-11-13",
     "dish_id": "D001",
     "quantity_sold": 46
   },
   {
     "sale_id": "S00252",
-    "sale_date": "2026-11-12",
+    "sale_date": "2026-11-13",
     "dish_id": "D002",
     "quantity_sold": 46
   },
   {
     "sale_id": "S00253",
-    "sale_date": "2026-11-12",
+    "sale_date": "2026-11-13",
     "dish_id": "D003",
     "quantity_sold": 40
   },
   {
     "sale_id": "S00254",
-    "sale_date": "2026-11-12",
+    "sale_date": "2026-11-13",
     "dish_id": "D004",
     "quantity_sold": 25
   },
   {
     "sale_id": "S00255",
-    "sale_date": "2026-11-12",
+    "sale_date": "2026-11-13",
     "dish_id": "D005",
     "quantity_sold": 40
   },
   {
     "sale_id": "S00256",
-    "sale_date": "2026-11-13",
+    "sale_date": "2026-11-14",
     "dish_id": "D001",
-    "quantity_sold": 36
+    "quantity_sold": 43
   },
   {
     "sale_id": "S00257",
-    "sale_date": "2026-11-13",
+    "sale_date": "2026-11-14",
     "dish_id": "D002",
-    "quantity_sold": 22
+    "quantity_sold": 26
   },
   {
     "sale_id": "S00258",
-    "sale_date": "2026-11-13",
+    "sale_date": "2026-11-14",
     "dish_id": "D003",
-    "quantity_sold": 16
+    "quantity_sold": 19
   },
   {
     "sale_id": "S00259",
-    "sale_date": "2026-11-13",
+    "sale_date": "2026-11-14",
     "dish_id": "D004",
-    "quantity_sold": 16
+    "quantity_sold": 19
   },
   {
     "sale_id": "S00260",
-    "sale_date": "2026-11-13",
+    "sale_date": "2026-11-14",
     "dish_id": "D005",
-    "quantity_sold": 52
+    "quantity_sold": 62
   },
   {
     "sale_id": "S00261",
-    "sale_date": "2026-11-14",
+    "sale_date": "2026-11-15",
     "dish_id": "D001",
     "quantity_sold": 44
   },
   {
     "sale_id": "S00262",
-    "sale_date": "2026-11-14",
+    "sale_date": "2026-11-15",
     "dish_id": "D002",
     "quantity_sold": 38
   },
   {
     "sale_id": "S00263",
-    "sale_date": "2026-11-14",
+    "sale_date": "2026-11-15",
     "dish_id": "D003",
     "quantity_sold": 44
   },
   {
     "sale_id": "S00264",
-    "sale_date": "2026-11-14",
+    "sale_date": "2026-11-15",
     "dish_id": "D004",
     "quantity_sold": 43
   },
   {
     "sale_id": "S00265",
-    "sale_date": "2026-11-14",
+    "sale_date": "2026-11-15",
     "dish_id": "D005",
     "quantity_sold": 46
   },
   {
     "sale_id": "S00266",
-    "sale_date": "2026-11-15",
+    "sale_date": "2026-11-16",
     "dish_id": "D001",
-    "quantity_sold": 15
+    "quantity_sold": 13
   },
   {
     "sale_id": "S00267",
-    "sale_date": "2026-11-15",
+    "sale_date": "2026-11-16",
     "dish_id": "D002",
-    "quantity_sold": 63
+    "quantity_sold": 53
   },
   {
     "sale_id": "S00268",
-    "sale_date": "2026-11-15",
+    "sale_date": "2026-11-16",
     "dish_id": "D003",
-    "quantity_sold": 61
+    "quantity_sold": 51
   },
   {
     "sale_id": "S00269",
-    "sale_date": "2026-11-15",
+    "sale_date": "2026-11-16",
     "dish_id": "D004",
-    "quantity_sold": 61
+    "quantity_sold": 51
   },
   {
     "sale_id": "S00270",
-    "sale_date": "2026-11-15",
+    "sale_date": "2026-11-16",
     "dish_id": "D005",
-    "quantity_sold": 19
+    "quantity_sold": 16
   },
   {
     "sale_id": "S00271",
-    "sale_date": "2026-11-16",
+    "sale_date": "2026-11-17",
     "dish_id": "D001",
     "quantity_sold": 13
   },
   {
     "sale_id": "S00272",
-    "sale_date": "2026-11-16",
+    "sale_date": "2026-11-17",
     "dish_id": "D002",
     "quantity_sold": 35
   },
   {
     "sale_id": "S00273",
-    "sale_date": "2026-11-16",
+    "sale_date": "2026-11-17",
     "dish_id": "D003",
     "quantity_sold": 31
   },
   {
     "sale_id": "S00274",
-    "sale_date": "2026-11-16",
+    "sale_date": "2026-11-17",
     "dish_id": "D004",
     "quantity_sold": 16
   },
   {
     "sale_id": "S00275",
-    "sale_date": "2026-11-16",
+    "sale_date": "2026-11-17",
     "dish_id": "D005",
     "quantity_sold": 25
   },
   {
     "sale_id": "S00276",
-    "sale_date": "2026-11-17",
+    "sale_date": "2026-11-18",
     "dish_id": "D001",
     "quantity_sold": 22
   },
   {
     "sale_id": "S00277",
-    "sale_date": "2026-11-17",
+    "sale_date": "2026-11-18",
     "dish_id": "D002",
     "quantity_sold": 22
   },
   {
     "sale_id": "S00278",
-    "sale_date": "2026-11-17",
+    "sale_date": "2026-11-18",
     "dish_id": "D003",
     "quantity_sold": 44
   },
   {
     "sale_id": "S00279",
-    "sale_date": "2026-11-17",
+    "sale_date": "2026-11-18",
     "dish_id": "D004",
     "quantity_sold": 38
   },
   {
     "sale_id": "S00280",
-    "sale_date": "2026-11-17",
+    "sale_date": "2026-11-18",
     "dish_id": "D005",
     "quantity_sold": 18
   },
   {
     "sale_id": "S00281",
-    "sale_date": "2026-11-18",
+    "sale_date": "2026-11-19",
     "dish_id": "D001",
     "quantity_sold": 37
   },
   {
     "sale_id": "S00282",
-    "sale_date": "2026-11-18",
+    "sale_date": "2026-11-19",
     "dish_id": "D002",
     "quantity_sold": 21
   },
   {
     "sale_id": "S00283",
-    "sale_date": "2026-11-18",
+    "sale_date": "2026-11-19",
     "dish_id": "D003",
     "quantity_sold": 27
   },
   {
     "sale_id": "S00284",
-    "sale_date": "2026-11-18",
+    "sale_date": "2026-11-19",
     "dish_id": "D004",
     "quantity_sold": 39
   },
   {
     "sale_id": "S00285",
-    "sale_date": "2026-11-18",
+    "sale_date": "2026-11-19",
     "dish_id": "D005",
     "quantity_sold": 25
   },
   {
     "sale_id": "S00286",
-    "sale_date": "2026-11-19",
+    "sale_date": "2026-11-20",
     "dish_id": "D001",
     "quantity_sold": 14
   },
   {
     "sale_id": "S00287",
-    "sale_date": "2026-11-19",
+    "sale_date": "2026-11-20",
     "dish_id": "D002",
     "quantity_sold": 38
   },
   {
     "sale_id": "S00288",
-    "sale_date": "2026-11-19",
+    "sale_date": "2026-11-20",
     "dish_id": "D003",
     "quantity_sold": 45
   },
   {
     "sale_id": "S00289",
-    "sale_date": "2026-11-19",
+    "sale_date": "2026-11-20",
     "dish_id": "D004",
     "quantity_sold": 16
   },
   {
     "sale_id": "S00290",
-    "sale_date": "2026-11-19",
+    "sale_date": "2026-11-20",
     "dish_id": "D005",
     "quantity_sold": 13
   },
   {
     "sale_id": "S00291",
-    "sale_date": "2026-11-20",
+    "sale_date": "2026-11-21",
     "dish_id": "D001",
-    "quantity_sold": 51
+    "quantity_sold": 61
   },
   {
     "sale_id": "S00292",
-    "sale_date": "2026-11-20",
+    "sale_date": "2026-11-21",
     "dish_id": "D002",
-    "quantity_sold": 44
+    "quantity_sold": 52
   },
   {
     "sale_id": "S00293",
-    "sale_date": "2026-11-20",
+    "sale_date": "2026-11-21",
     "dish_id": "D003",
-    "quantity_sold": 10
+    "quantity_sold": 12
   },
   {
     "sale_id": "S00294",
-    "sale_date": "2026-11-20",
+    "sale_date": "2026-11-21",
     "dish_id": "D004",
-    "quantity_sold": 15
+    "quantity_sold": 18
   },
   {
     "sale_id": "S00295",
-    "sale_date": "2026-11-20",
+    "sale_date": "2026-11-21",
     "dish_id": "D005",
-    "quantity_sold": 25
+    "quantity_sold": 30
   },
   {
     "sale_id": "S00296",
-    "sale_date": "2026-11-21",
+    "sale_date": "2026-11-22",
     "dish_id": "D001",
     "quantity_sold": 24
   },
   {
     "sale_id": "S00297",
-    "sale_date": "2026-11-21",
+    "sale_date": "2026-11-22",
     "dish_id": "D002",
     "quantity_sold": 43
   },
   {
     "sale_id": "S00298",
-    "sale_date": "2026-11-21",
+    "sale_date": "2026-11-22",
     "dish_id": "D003",
     "quantity_sold": 49
   },
   {
     "sale_id": "S00299",
-    "sale_date": "2026-11-21",
+    "sale_date": "2026-11-22",
     "dish_id": "D004",
     "quantity_sold": 48
   },
   {
     "sale_id": "S00300",
-    "sale_date": "2026-11-21",
+    "sale_date": "2026-11-22",
     "dish_id": "D005",
     "quantity_sold": 27
   },
   {
     "sale_id": "S00301",
-    "sale_date": "2026-11-22",
+    "sale_date": "2026-11-23",
     "dish_id": "D001",
-    "quantity_sold": 42
+    "quantity_sold": 35
   },
   {
     "sale_id": "S00302",
-    "sale_date": "2026-11-22",
+    "sale_date": "2026-11-23",
     "dish_id": "D002",
-    "quantity_sold": 15
+    "quantity_sold": 13
   },
   {
     "sale_id": "S00303",
-    "sale_date": "2026-11-22",
+    "sale_date": "2026-11-23",
     "dish_id": "D003",
-    "quantity_sold": 24
+    "quantity_sold": 20
   },
   {
     "sale_id": "S00304",
-    "sale_date": "2026-11-22",
+    "sale_date": "2026-11-23",
     "dish_id": "D004",
-    "quantity_sold": 40
+    "quantity_sold": 34
   },
   {
     "sale_id": "S00305",
-    "sale_date": "2026-11-22",
+    "sale_date": "2026-11-23",
     "dish_id": "D005",
-    "quantity_sold": 12
+    "quantity_sold": 10
   },
   {
     "sale_id": "S00306",
-    "sale_date": "2026-11-23",
+    "sale_date": "2026-11-24",
     "dish_id": "D001",
     "quantity_sold": 34
   },
   {
     "sale_id": "S00307",
-    "sale_date": "2026-11-23",
+    "sale_date": "2026-11-24",
     "dish_id": "D002",
     "quantity_sold": 26
   },
   {
     "sale_id": "S00308",
-    "sale_date": "2026-11-23",
+    "sale_date": "2026-11-24",
     "dish_id": "D003",
     "quantity_sold": 39
   },
   {
     "sale_id": "S00309",
-    "sale_date": "2026-11-23",
+    "sale_date": "2026-11-24",
     "dish_id": "D004",
     "quantity_sold": 28
   },
   {
     "sale_id": "S00310",
-    "sale_date": "2026-11-23",
+    "sale_date": "2026-11-24",
     "dish_id": "D005",
     "quantity_sold": 37
   },
   {
     "sale_id": "S00311",
-    "sale_date": "2026-11-24",
+    "sale_date": "2026-11-25",
     "dish_id": "D001",
     "quantity_sold": 54
   },
   {
     "sale_id": "S00312",
-    "sale_date": "2026-11-24",
+    "sale_date": "2026-11-25",
     "dish_id": "D002",
     "quantity_sold": 45
   },
   {
     "sale_id": "S00313",
-    "sale_date": "2026-11-24",
+    "sale_date": "2026-11-25",
     "dish_id": "D003",
     "quantity_sold": 52
   },
   {
     "sale_id": "S00314",
-    "sale_date": "2026-11-24",
+    "sale_date": "2026-11-25",
     "dish_id": "D004",
     "quantity_sold": 55
   },
   {
     "sale_id": "S00315",
-    "sale_date": "2026-11-24",
+    "sale_date": "2026-11-25",
     "dish_id": "D005",
     "quantity_sold": 41
   },
   {
     "sale_id": "S00316",
-    "sale_date": "2026-11-25",
+    "sale_date": "2026-11-26",
     "dish_id": "D001",
     "quantity_sold": 19
   },
   {
     "sale_id": "S00317",
-    "sale_date": "2026-11-25",
+    "sale_date": "2026-11-26",
     "dish_id": "D002",
     "quantity_sold": 22
   },
   {
     "sale_id": "S00318",
-    "sale_date": "2026-11-25",
+    "sale_date": "2026-11-26",
     "dish_id": "D003",
     "quantity_sold": 28
   },
   {
     "sale_id": "S00319",
-    "sale_date": "2026-11-25",
+    "sale_date": "2026-11-26",
     "dish_id": "D004",
     "quantity_sold": 23
   },
   {
     "sale_id": "S00320",
-    "sale_date": "2026-11-25",
+    "sale_date": "2026-11-26",
     "dish_id": "D005",
     "quantity_sold": 13
   },
   {
     "sale_id": "S00321",
-    "sale_date": "2026-11-26",
+    "sale_date": "2026-11-27",
     "dish_id": "D001",
     "quantity_sold": 47
   },
   {
     "sale_id": "S00322",
-    "sale_date": "2026-11-26",
+    "sale_date": "2026-11-27",
     "dish_id": "D002",
     "quantity_sold": 44
   },
   {
     "sale_id": "S00323",
-    "sale_date": "2026-11-26",
+    "sale_date": "2026-11-27",
     "dish_id": "D003",
     "quantity_sold": 13
   },
   {
     "sale_id": "S00324",
-    "sale_date": "2026-11-26",
+    "sale_date": "2026-11-27",
     "dish_id": "D004",
     "quantity_sold": 30
   },
   {
     "sale_id": "S00325",
-    "sale_date": "2026-11-26",
+    "sale_date": "2026-11-27",
     "dish_id": "D005",
     "quantity_sold": 13
   },
   {
     "sale_id": "S00326",
-    "sale_date": "2026-11-27",
+    "sale_date": "2026-11-28",
     "dish_id": "D001",
-    "quantity_sold": 13
+    "quantity_sold": 15
   },
   {
     "sale_id": "S00327",
-    "sale_date": "2026-11-27",
+    "sale_date": "2026-11-28",
     "dish_id": "D002",
-    "quantity_sold": 47
+    "quantity_sold": 56
   },
   {
     "sale_id": "S00328",
-    "sale_date": "2026-11-27",
+    "sale_date": "2026-11-28",
     "dish_id": "D003",
-    "quantity_sold": 40
+    "quantity_sold": 48
   },
   {
     "sale_id": "S00329",
-    "sale_date": "2026-11-27",
+    "sale_date": "2026-11-28",
     "dish_id": "D004",
-    "quantity_sold": 42
+    "quantity_sold": 50
   },
   {
     "sale_id": "S00330",
-    "sale_date": "2026-11-27",
+    "sale_date": "2026-11-28",
     "dish_id": "D005",
-    "quantity_sold": 43
+    "quantity_sold": 51
   },
   {
     "sale_id": "S00331",
-    "sale_date": "2026-11-28",
+    "sale_date": "2026-11-29",
     "dish_id": "D001",
     "quantity_sold": 24
   },
   {
     "sale_id": "S00332",
-    "sale_date": "2026-11-28",
+    "sale_date": "2026-11-29",
     "dish_id": "D002",
     "quantity_sold": 15
   },
   {
     "sale_id": "S00333",
-    "sale_date": "2026-11-28",
+    "sale_date": "2026-11-29",
     "dish_id": "D003",
     "quantity_sold": 50
   },
   {
     "sale_id": "S00334",
-    "sale_date": "2026-11-28",
+    "sale_date": "2026-11-29",
     "dish_id": "D004",
     "quantity_sold": 18
   },
   {
     "sale_id": "S00335",
-    "sale_date": "2026-11-28",
+    "sale_date": "2026-11-29",
     "dish_id": "D005",
     "quantity_sold": 25
   },
   {
     "sale_id": "S00336",
-    "sale_date": "2026-11-29",
+    "sale_date": "2026-11-30",
     "dish_id": "D001",
-    "quantity_sold": 16
+    "quantity_sold": 14
   },
   {
     "sale_id": "S00337",
-    "sale_date": "2026-11-29",
+    "sale_date": "2026-11-30",
     "dish_id": "D002",
-    "quantity_sold": 57
+    "quantity_sold": 48
   },
   {
     "sale_id": "S00338",
-    "sale_date": "2026-11-29",
+    "sale_date": "2026-11-30",
     "dish_id": "D003",
-    "quantity_sold": 16
+    "quantity_sold": 14
   },
   {
     "sale_id": "S00339",
-    "sale_date": "2026-11-29",
+    "sale_date": "2026-11-30",
     "dish_id": "D004",
-    "quantity_sold": 63
+    "quantity_sold": 53
   },
   {
     "sale_id": "S00340",
-    "sale_date": "2026-11-29",
+    "sale_date": "2026-11-30",
     "dish_id": "D005",
-    "quantity_sold": 30
+    "quantity_sold": 25
   },
   {
     "sale_id": "S00341",
-    "sale_date": "2026-11-30",
+    "sale_date": "2026-12-01",
     "dish_id": "D001",
     "quantity_sold": 35
   },
   {
     "sale_id": "S00342",
-    "sale_date": "2026-11-30",
+    "sale_date": "2026-12-01",
     "dish_id": "D002",
     "quantity_sold": 17
   },
   {
     "sale_id": "S00343",
-    "sale_date": "2026-11-30",
+    "sale_date": "2026-12-01",
     "dish_id": "D003",
     "quantity_sold": 46
   },
   {
     "sale_id": "S00344",
-    "sale_date": "2026-11-30",
+    "sale_date": "2026-12-01",
     "dish_id": "D004",
     "quantity_sold": 25
   },
   {
     "sale_id": "S00345",
-    "sale_date": "2026-11-30",
+    "sale_date": "2026-12-01",
     "dish_id": "D005",
     "quantity_sold": 47
   },
   {
     "sale_id": "S00346",
-    "sale_date": "2026-12-01",
+    "sale_date": "2026-12-02",
     "dish_id": "D001",
     "quantity_sold": 48
   },
   {
     "sale_id": "S00347",
-    "sale_date": "2026-12-01",
+    "sale_date": "2026-12-02",
     "dish_id": "D002",
     "quantity_sold": 12
   },
   {
     "sale_id": "S00348",
-    "sale_date": "2026-12-01",
+    "sale_date": "2026-12-02",
     "dish_id": "D003",
     "quantity_sold": 49
   },
   {
     "sale_id": "S00349",
-    "sale_date": "2026-12-01",
+    "sale_date": "2026-12-02",
     "dish_id": "D004",
     "quantity_sold": 15
   },
   {
     "sale_id": "S00350",
-    "sale_date": "2026-12-01",
+    "sale_date": "2026-12-02",
     "dish_id": "D005",
     "quantity_sold": 36
   },
   {
     "sale_id": "S00351",
-    "sale_date": "2026-12-02",
+    "sale_date": "2026-12-03",
     "dish_id": "D001",
     "quantity_sold": 52
   },
   {
     "sale_id": "S00352",
-    "sale_date": "2026-12-02",
+    "sale_date": "2026-12-03",
     "dish_id": "D002",
     "quantity_sold": 47
   },
   {
     "sale_id": "S00353",
-    "sale_date": "2026-12-02",
+    "sale_date": "2026-12-03",
     "dish_id": "D003",
     "quantity_sold": 46
   },
   {
     "sale_id": "S00354",
-    "sale_date": "2026-12-02",
+    "sale_date": "2026-12-03",
     "dish_id": "D004",
     "quantity_sold": 43
   },
   {
     "sale_id": "S00355",
-    "sale_date": "2026-12-02",
+    "sale_date": "2026-12-03",
     "dish_id": "D005",
     "quantity_sold": 30
   },
   {
     "sale_id": "S00356",
-    "sale_date": "2026-12-03",
+    "sale_date": "2026-12-04",
     "dish_id": "D001",
     "quantity_sold": 26
   },
   {
     "sale_id": "S00357",
-    "sale_date": "2026-12-03",
+    "sale_date": "2026-12-04",
     "dish_id": "D002",
     "quantity_sold": 23
   },
   {
     "sale_id": "S00358",
-    "sale_date": "2026-12-03",
+    "sale_date": "2026-12-04",
     "dish_id": "D003",
     "quantity_sold": 52
   },
   {
     "sale_id": "S00359",
-    "sale_date": "2026-12-03",
+    "sale_date": "2026-12-04",
     "dish_id": "D004",
     "quantity_sold": 55
   },
   {
     "sale_id": "S00360",
-    "sale_date": "2026-12-03",
+    "sale_date": "2026-12-04",
     "dish_id": "D005",
     "quantity_sold": 30
   },
   {
     "sale_id": "S00361",
-    "sale_date": "2026-12-04",
+    "sale_date": "2026-12-05",
     "dish_id": "D001",
-    "quantity_sold": 25
+    "quantity_sold": 30
   },
   {
     "sale_id": "S00362",
-    "sale_date": "2026-12-04",
+    "sale_date": "2026-12-05",
     "dish_id": "D002",
-    "quantity_sold": 26
+    "quantity_sold": 31
   },
   {
     "sale_id": "S00363",
-    "sale_date": "2026-12-04",
+    "sale_date": "2026-12-05",
     "dish_id": "D003",
-    "quantity_sold": 35
+    "quantity_sold": 42
   },
   {
     "sale_id": "S00364",
-    "sale_date": "2026-12-04",
+    "sale_date": "2026-12-05",
     "dish_id": "D004",
-    "quantity_sold": 18
+    "quantity_sold": 21
   },
   {
     "sale_id": "S00365",
-    "sale_date": "2026-12-04",
+    "sale_date": "2026-12-05",
     "dish_id": "D005",
-    "quantity_sold": 52
+    "quantity_sold": 62
   },
   {
     "sale_id": "S00366",
-    "sale_date": "2026-12-05",
+    "sale_date": "2026-12-06",
     "dish_id": "D001",
     "quantity_sold": 61
   },
   {
     "sale_id": "S00367",
-    "sale_date": "2026-12-05",
+    "sale_date": "2026-12-06",
     "dish_id": "D002",
     "quantity_sold": 34
   },
   {
     "sale_id": "S00368",
-    "sale_date": "2026-12-05",
+    "sale_date": "2026-12-06",
     "dish_id": "D003",
     "quantity_sold": 46
   },
   {
     "sale_id": "S00369",
-    "sale_date": "2026-12-05",
+    "sale_date": "2026-12-06",
     "dish_id": "D004",
     "quantity_sold": 36
   },
   {
     "sale_id": "S00370",
-    "sale_date": "2026-12-05",
+    "sale_date": "2026-12-06",
     "dish_id": "D005",
     "quantity_sold": 16
   },
   {
     "sale_id": "S00371",
-    "sale_date": "2026-12-06",
+    "sale_date": "2026-12-07",
     "dish_id": "D001",
-    "quantity_sold": 12
+    "quantity_sold": 10
   },
   {
     "sale_id": "S00372",
-    "sale_date": "2026-12-06",
+    "sale_date": "2026-12-07",
     "dish_id": "D002",
-    "quantity_sold": 46
+    "quantity_sold": 39
   },
   {
     "sale_id": "S00373",
-    "sale_date": "2026-12-06",
+    "sale_date": "2026-12-07",
     "dish_id": "D003",
-    "quantity_sold": 58
+    "quantity_sold": 49
   },
   {
     "sale_id": "S00374",
-    "sale_date": "2026-12-06",
+    "sale_date": "2026-12-07",
     "dish_id": "D004",
-    "quantity_sold": 55
+    "quantity_sold": 46
   },
   {
     "sale_id": "S00375",
-    "sale_date": "2026-12-06",
+    "sale_date": "2026-12-07",
     "dish_id": "D005",
-    "quantity_sold": 19
+    "quantity_sold": 16
   },
   {
     "sale_id": "S00376",
-    "sale_date": "2026-12-07",
+    "sale_date": "2026-12-08",
     "dish_id": "D001",
     "quantity_sold": 14
   },
   {
     "sale_id": "S00377",
-    "sale_date": "2026-12-07",
+    "sale_date": "2026-12-08",
     "dish_id": "D002",
     "quantity_sold": 44
   },
   {
     "sale_id": "S00378",
-    "sale_date": "2026-12-07",
+    "sale_date": "2026-12-08",
     "dish_id": "D003",
     "quantity_sold": 23
   },
   {
     "sale_id": "S00379",
-    "sale_date": "2026-12-07",
+    "sale_date": "2026-12-08",
     "dish_id": "D004",
     "quantity_sold": 42
   },
   {
     "sale_id": "S00380",
-    "sale_date": "2026-12-07",
+    "sale_date": "2026-12-08",
     "dish_id": "D005",
     "quantity_sold": 26
   },
   {
     "sale_id": "S00381",
-    "sale_date": "2026-12-08",
+    "sale_date": "2026-12-09",
     "dish_id": "D001",
     "quantity_sold": 18
   },
   {
     "sale_id": "S00382",
-    "sale_date": "2026-12-08",
+    "sale_date": "2026-12-09",
     "dish_id": "D002",
     "quantity_sold": 32
   },
   {
     "sale_id": "S00383",
-    "sale_date": "2026-12-08",
+    "sale_date": "2026-12-09",
     "dish_id": "D003",
     "quantity_sold": 14
   },
   {
     "sale_id": "S00384",
-    "sale_date": "2026-12-08",
+    "sale_date": "2026-12-09",
     "dish_id": "D004",
     "quantity_sold": 25
   },
   {
     "sale_id": "S00385",
-    "sale_date": "2026-12-08",
+    "sale_date": "2026-12-09",
     "dish_id": "D005",
     "quantity_sold": 33
   },
   {
     "sale_id": "S00386",
-    "sale_date": "2026-12-09",
+    "sale_date": "2026-12-10",
     "dish_id": "D001",
     "quantity_sold": 28
   },
   {
     "sale_id": "S00387",
-    "sale_date": "2026-12-09",
+    "sale_date": "2026-12-10",
     "dish_id": "D002",
     "quantity_sold": 20
   },
   {
     "sale_id": "S00388",
-    "sale_date": "2026-12-09",
+    "sale_date": "2026-12-10",
     "dish_id": "D003",
     "quantity_sold": 38
   },
   {
     "sale_id": "S00389",
-    "sale_date": "2026-12-09",
+    "sale_date": "2026-12-10",
     "dish_id": "D004",
     "quantity_sold": 44
   },
   {
     "sale_id": "S00390",
-    "sale_date": "2026-12-09",
+    "sale_date": "2026-12-10",
     "dish_id": "D005",
     "quantity_sold": 55
   },
   {
     "sale_id": "S00391",
-    "sale_date": "2026-12-10",
+    "sale_date": "2026-12-11",
     "dish_id": "D001",
     "quantity_sold": 29
   },
   {
     "sale_id": "S00392",
-    "sale_date": "2026-12-10",
+    "sale_date": "2026-12-11",
     "dish_id": "D002",
     "quantity_sold": 49
   },
   {
     "sale_id": "S00393",
-    "sale_date": "2026-12-10",
+    "sale_date": "2026-12-11",
     "dish_id": "D003",
     "quantity_sold": 51
   },
   {
     "sale_id": "S00394",
-    "sale_date": "2026-12-10",
+    "sale_date": "2026-12-11",
     "dish_id": "D004",
     "quantity_sold": 43
   },
   {
     "sale_id": "S00395",
-    "sale_date": "2026-12-10",
+    "sale_date": "2026-12-11",
     "dish_id": "D005",
     "quantity_sold": 10
   },
   {
     "sale_id": "S00396",
-    "sale_date": "2026-12-11",
+    "sale_date": "2026-12-12",
     "dish_id": "D001",
-    "quantity_sold": 52
+    "quantity_sold": 62
   },
   {
     "sale_id": "S00397",
-    "sale_date": "2026-12-11",
+    "sale_date": "2026-12-12",
     "dish_id": "D002",
-    "quantity_sold": 45
+    "quantity_sold": 54
   },
   {
     "sale_id": "S00398",
-    "sale_date": "2026-12-11",
+    "sale_date": "2026-12-12",
     "dish_id": "D003",
-    "quantity_sold": 29
+    "quantity_sold": 34
   },
   {
     "sale_id": "S00399",
-    "sale_date": "2026-12-11",
+    "sale_date": "2026-12-12",
     "dish_id": "D004",
-    "quantity_sold": 52
+    "quantity_sold": 62
   },
   {
     "sale_id": "S00400",
-    "sale_date": "2026-12-11",
+    "sale_date": "2026-12-12",
     "dish_id": "D005",
-    "quantity_sold": 16
+    "quantity_sold": 19
   },
   {
     "sale_id": "S00401",
-    "sale_date": "2026-12-12",
+    "sale_date": "2026-12-13",
     "dish_id": "D001",
     "quantity_sold": 21
   },
   {
     "sale_id": "S00402",
-    "sale_date": "2026-12-12",
+    "sale_date": "2026-12-13",
     "dish_id": "D002",
     "quantity_sold": 31
   },
   {
     "sale_id": "S00403",
-    "sale_date": "2026-12-12",
+    "sale_date": "2026-12-13",
     "dish_id": "D003",
     "quantity_sold": 20
   },
   {
     "sale_id": "S00404",
-    "sale_date": "2026-12-12",
+    "sale_date": "2026-12-13",
     "dish_id": "D004",
     "quantity_sold": 19
   },
   {
     "sale_id": "S00405",
-    "sale_date": "2026-12-12",
+    "sale_date": "2026-12-13",
     "dish_id": "D005",
     "quantity_sold": 54
   },
   {
     "sale_id": "S00406",
-    "sale_date": "2026-12-13",
+    "sale_date": "2026-12-14",
     "dish_id": "D001",
-    "quantity_sold": 22
+    "quantity_sold": 19
   },
   {
     "sale_id": "S00407",
-    "sale_date": "2026-12-13",
+    "sale_date": "2026-12-14",
     "dish_id": "D002",
-    "quantity_sold": 32
-  },
-  {
-    "sale_id": "S00408",
-    "sale_date": "2026-12-13",
-    "dish_id": "D003",
-    "quantity_sold": 33
-  },
-  {
-    "sale_id": "S00409",
-    "sale_date": "2026-12-13",
-    "dish_id": "D004",
-    "quantity_sold": 57
-  },
-  {
-    "sale_id": "S00410",
-    "sale_date": "2026-12-13",
-    "dish_id": "D005",
     "quantity_sold": 27
   },
   {
-    "sale_id": "S00411",
+    "sale_id": "S00408",
     "sale_date": "2026-12-14",
+    "dish_id": "D003",
+    "quantity_sold": 28
+  },
+  {
+    "sale_id": "S00409",
+    "sale_date": "2026-12-14",
+    "dish_id": "D004",
+    "quantity_sold": 48
+  },
+  {
+    "sale_id": "S00410",
+    "sale_date": "2026-12-14",
+    "dish_id": "D005",
+    "quantity_sold": 23
+  },
+  {
+    "sale_id": "S00411",
+    "sale_date": "2026-12-15",
     "dish_id": "D001",
     "quantity_sold": 55
   },
   {
     "sale_id": "S00412",
-    "sale_date": "2026-12-14",
+    "sale_date": "2026-12-15",
     "dish_id": "D002",
     "quantity_sold": 31
   },
   {
     "sale_id": "S00413",
-    "sale_date": "2026-12-14",
+    "sale_date": "2026-12-15",
     "dish_id": "D003",
     "quantity_sold": 23
   },
   {
     "sale_id": "S00414",
-    "sale_date": "2026-12-14",
+    "sale_date": "2026-12-15",
     "dish_id": "D004",
     "quantity_sold": 53
   },
   {
     "sale_id": "S00415",
-    "sale_date": "2026-12-14",
+    "sale_date": "2026-12-15",
     "dish_id": "D005",
     "quantity_sold": 50
   },
   {
     "sale_id": "S00416",
-    "sale_date": "2026-12-15",
+    "sale_date": "2026-12-16",
     "dish_id": "D001",
     "quantity_sold": 26
   },
   {
     "sale_id": "S00417",
-    "sale_date": "2026-12-15",
+    "sale_date": "2026-12-16",
     "dish_id": "D002",
     "quantity_sold": 42
   },
   {
     "sale_id": "S00418",
-    "sale_date": "2026-12-15",
+    "sale_date": "2026-12-16",
     "dish_id": "D003",
     "quantity_sold": 41
   },
   {
     "sale_id": "S00419",
-    "sale_date": "2026-12-15",
+    "sale_date": "2026-12-16",
     "dish_id": "D004",
     "quantity_sold": 26
   },
   {
     "sale_id": "S00420",
-    "sale_date": "2026-12-15",
+    "sale_date": "2026-12-16",
     "dish_id": "D005",
     "quantity_sold": 13
   },
   {
     "sale_id": "S00421",
-    "sale_date": "2026-12-16",
+    "sale_date": "2026-12-17",
     "dish_id": "D001",
     "quantity_sold": 15
   },
   {
     "sale_id": "S00422",
-    "sale_date": "2026-12-16",
+    "sale_date": "2026-12-17",
     "dish_id": "D002",
     "quantity_sold": 50
   },
   {
     "sale_id": "S00423",
-    "sale_date": "2026-12-16",
+    "sale_date": "2026-12-17",
     "dish_id": "D003",
     "quantity_sold": 37
   },
   {
     "sale_id": "S00424",
-    "sale_date": "2026-12-16",
+    "sale_date": "2026-12-17",
     "dish_id": "D004",
     "quantity_sold": 27
   },
   {
     "sale_id": "S00425",
-    "sale_date": "2026-12-16",
+    "sale_date": "2026-12-17",
     "dish_id": "D005",
     "quantity_sold": 12
   },
   {
     "sale_id": "S00426",
-    "sale_date": "2026-12-17",
+    "sale_date": "2026-12-18",
     "dish_id": "D001",
     "quantity_sold": 10
   },
   {
     "sale_id": "S00427",
-    "sale_date": "2026-12-17",
+    "sale_date": "2026-12-18",
     "dish_id": "D002",
     "quantity_sold": 31
   },
   {
     "sale_id": "S00428",
-    "sale_date": "2026-12-17",
+    "sale_date": "2026-12-18",
     "dish_id": "D003",
     "quantity_sold": 18
   },
   {
     "sale_id": "S00429",
-    "sale_date": "2026-12-17",
+    "sale_date": "2026-12-18",
     "dish_id": "D004",
     "quantity_sold": 50
   },
   {
     "sale_id": "S00430",
-    "sale_date": "2026-12-17",
+    "sale_date": "2026-12-18",
     "dish_id": "D005",
     "quantity_sold": 26
   },
   {
     "sale_id": "S00431",
-    "sale_date": "2026-12-18",
+    "sale_date": "2026-12-19",
     "dish_id": "D001",
-    "quantity_sold": 20
+    "quantity_sold": 24
   },
   {
     "sale_id": "S00432",
-    "sale_date": "2026-12-18",
+    "sale_date": "2026-12-19",
     "dish_id": "D002",
-    "quantity_sold": 38
-  },
-  {
-    "sale_id": "S00433",
-    "sale_date": "2026-12-18",
-    "dish_id": "D003",
     "quantity_sold": 45
   },
   {
+    "sale_id": "S00433",
+    "sale_date": "2026-12-19",
+    "dish_id": "D003",
+    "quantity_sold": 54
+  },
+  {
     "sale_id": "S00434",
-    "sale_date": "2026-12-18",
+    "sale_date": "2026-12-19",
     "dish_id": "D004",
-    "quantity_sold": 55
+    "quantity_sold": 66
   },
   {
     "sale_id": "S00435",
-    "sale_date": "2026-12-18",
+    "sale_date": "2026-12-19",
     "dish_id": "D005",
-    "quantity_sold": 37
+    "quantity_sold": 44
   },
   {
     "sale_id": "S00436",
-    "sale_date": "2026-12-19",
+    "sale_date": "2026-12-20",
     "dish_id": "D001",
     "quantity_sold": 54
   },
   {
     "sale_id": "S00437",
-    "sale_date": "2026-12-19",
+    "sale_date": "2026-12-20",
     "dish_id": "D002",
     "quantity_sold": 12
   },
   {
     "sale_id": "S00438",
-    "sale_date": "2026-12-19",
+    "sale_date": "2026-12-20",
     "dish_id": "D003",
     "quantity_sold": 20
   },
   {
     "sale_id": "S00439",
-    "sale_date": "2026-12-19",
+    "sale_date": "2026-12-20",
     "dish_id": "D004",
     "quantity_sold": 16
   },
   {
     "sale_id": "S00440",
-    "sale_date": "2026-12-19",
+    "sale_date": "2026-12-20",
     "dish_id": "D005",
     "quantity_sold": 64
   },
   {
     "sale_id": "S00441",
-    "sale_date": "2026-12-20",
+    "sale_date": "2026-12-21",
     "dish_id": "D001",
-    "quantity_sold": 22
+    "quantity_sold": 19
   },
   {
     "sale_id": "S00442",
-    "sale_date": "2026-12-20",
+    "sale_date": "2026-12-21",
     "dish_id": "D002",
-    "quantity_sold": 52
+    "quantity_sold": 44
   },
   {
     "sale_id": "S00443",
-    "sale_date": "2026-12-20",
+    "sale_date": "2026-12-21",
     "dish_id": "D003",
-    "quantity_sold": 14
+    "quantity_sold": 12
   },
   {
     "sale_id": "S00444",
-    "sale_date": "2026-12-20",
+    "sale_date": "2026-12-21",
     "dish_id": "D004",
-    "quantity_sold": 39
+    "quantity_sold": 33
   },
   {
     "sale_id": "S00445",
-    "sale_date": "2026-12-20",
+    "sale_date": "2026-12-21",
     "dish_id": "D005",
-    "quantity_sold": 56
+    "quantity_sold": 47
   },
   {
     "sale_id": "S00446",
-    "sale_date": "2026-12-21",
+    "sale_date": "2026-12-22",
     "dish_id": "D001",
     "quantity_sold": 45
   },
   {
     "sale_id": "S00447",
-    "sale_date": "2026-12-21",
+    "sale_date": "2026-12-22",
     "dish_id": "D002",
     "quantity_sold": 19
   },
   {
     "sale_id": "S00448",
-    "sale_date": "2026-12-21",
+    "sale_date": "2026-12-22",
     "dish_id": "D003",
     "quantity_sold": 37
   },
   {
     "sale_id": "S00449",
-    "sale_date": "2026-12-21",
+    "sale_date": "2026-12-22",
     "dish_id": "D004",
     "quantity_sold": 18
   },
   {
     "sale_id": "S00450",
-    "sale_date": "2026-12-21",
+    "sale_date": "2026-12-22",
     "dish_id": "D005",
     "quantity_sold": 12
   }

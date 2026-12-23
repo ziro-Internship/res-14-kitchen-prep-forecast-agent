@@ -45,6 +45,16 @@ class OfflineLLM:
         )
         original_text = str(original_text).strip()
         text = original_text.lower()
+        
+        # Purchase request (must be checked before inventory keywords)
+        if any(word in text for word in [
+            "purchase request",
+            "create purchase",
+            "buy ingredients",
+            "order ingredients",
+        ]):
+            return _call("create_purchase_request", {})
+
 
         # 1. Station-wise kitchen preparation list
         if any(word in text for word in [
