@@ -2,60 +2,111 @@
 
 ## 1. Dataset Overview
 
-This project uses synthetic restaurant operational data to build and test an AI-powered Kitchen Prep Forecast Agent.
+This project uses synthetic restaurant operational data to develop and evaluate an AI-powered Kitchen Prep Forecast Agent.
 
-The data represents an Indian restaurant environment, including menu items, historical sales, ingredients, recipes, inventory, and customer orders.
+The dataset represents an Indian restaurant environment, including menu items, historical sales, ingredients, recipes, inventory, and customer orders.
 
-## 2. Data Generation Method
+The project uses Hyderabad, Telangana, as its regional context.
 
-The datasets are generated using:
+## 2. Data Generation Methodology
 
-- **Python:** Generates and saves structured JSON datasets.
-- **Faker (`en_IN`):** Generates fictional Indian-style customer names and city names.
-- **Python Random:** Generates synthetic sales quantities, order quantities, and payment methods.
-- **LLM (Groq API):** Optionally generates fictional restaurant kitchen scenarios when an API key is configured.
+The synthetic data generation methodology combines Python, Faker, and LLM-assisted generation.
 
-A fixed random seed is used for reproducibility of Faker and random-generated records.
+- **Python:** Generates structured JSON datasets, sales quantities, order records, inventory values, and recipe relationships.
+- **Faker (`en_IN`):** Generates fictional Indian-style customer names and location-related values.
+- **Python Random:** Generates synthetic quantities, payment methods, and demand variations.
+- **LLM (Groq API):** Supports the generation of fictional restaurant kitchen scenarios, regional menu descriptions, and contextual demand assumptions.
+- **Fixed Random Seed:** Supports reproducibility of Python and Faker-generated records.
 
-## 3. Dataset Files and Expected Records
+### LLM-assisted generation workflow
 
-| File | Expected records | Description |
+1. Define the restaurant context, regional menu, and kitchen requirements.
+2. Use an LLM to generate fictional kitchen scenarios and contextual assumptions.
+3. Validate generated content before using it.
+4. Use Python to structure and save the datasets as JSON.
+5. Use Faker and seeded random generation for reproducible synthetic records.
+
+LLM-generated scenarios are optional and depend on API configuration. They are not included in the verified dataset counts below unless generated and saved separately.
+
+## 3. Dataset Files and Verified Record Counts
+
+The following counts were verified directly from the generated JSON files.
+
+| File | Actual records | Description |
 |---|---:|---|
 | dishes.json | 5 | Restaurant menu items |
-| sales.json | 450 | 90 days of historical sales |
+| sales.json | 450 | Historical synthetic sales |
 | ingredients.json | 6 | Ingredient information |
 | recipes.json | 11 | Dish-to-ingredient mappings |
 | inventory.json | 6 | Available ingredient stock |
 | orders.json | 100 | Synthetic customer orders |
-| llm_scenarios.json | Up to 5 | Optional LLM-generated scenarios |
+| sample.json | 50 | Sample records |
 
-## 4. Data Characteristics
+**Core dataset records:** 578
+**Total records across all listed JSON files:** 628
 
-- Indian restaurant menu and kitchen stations.
-- Prices represented in Indian Rupees (INR).
+Note: The sample dataset is counted separately and may overlap with the core datasets. These figures represent file record counts, not necessarily unique business transactions.
+
+## 4. Indian Regional Context
+
+The dataset uses an Indian restaurant context with Hyderabad-inspired menu and operational assumptions.
+
+### Currency and measurements
+- Currency: Indian Rupees (INR / ₹).
+- Ingredient measurements: Kilograms and litres.
+- Location context: Hyderabad, Telangana, India.
+
+### Regional menu examples
+- Chicken Biryani
+- Vegetable Biryani
+- Paneer Butter Masala
+- Other Indian restaurant dishes.
+
+### Festival and seasonal context
+
+Relevant Indian festivals and occasions considered for future demand modelling include:
+
+- Sankranti
+- Ugadi
+- Ramzan and Eid
+- Bonalu
+- Bathukamma
+- Diwali
+
+These festivals can influence hypothetical customer demand, menu popularity, ingredient requirements, and kitchen preparation planning.
+
+Festival-related demand changes are illustrative assumptions, not observations from real restaurants.
+
+## 5. Data Characteristics
+
+- Synthetic Indian restaurant menu and kitchen station information.
+- Prices represented in Indian Rupees.
 - Ingredient measurements in kilograms and litres.
 - Historical sales covering 90 days.
-- Fictional customer names and city names.
+- Fictional customer names and city information.
 - Synthetic order quantities and payment methods.
-- Weekend sales demand variation.
+- Weekend demand variation.
+- Hyderabad regional food context.
+- Potential festival-related demand scenarios.
 
-## 5. Privacy and Ethics
+## 6. Privacy and Ethics
 
 - No real customer information is used.
 - No actual restaurant transaction records are included.
 - All generated customer and order records are fictional.
-- The data is intended only for development, demonstration, and testing.
+- No personally identifiable customer information is intentionally included.
+- Data is intended only for development, demonstration, and testing.
 
-## 6. Known Limitations
+## 7. Known Limitations
 
 - Synthetic sales may not represent actual restaurant demand.
-- Seasonal trends, holidays, and special events are not fully represented.
-- Ingredient quantities and recipes are illustrative.
-- Inventory values are sample values.
+- Festival and seasonal demand patterns are illustrative.
+- Ingredient quantities and recipes are sample values.
+- Inventory values are synthetic.
 - LLM-generated scenarios may vary between runs.
-- Forecast accuracy needs evaluation using suitable real-world historical data before production use.
+- Forecast accuracy requires evaluation using suitable real-world historical data before production deployment.
 
-## 7. Intended Use
+## 8. Intended Use
 
 The datasets support the Kitchen Prep Forecast Agent in:
 
@@ -64,11 +115,20 @@ The datasets support the Kitchen Prep Forecast Agent in:
 3. Checking available inventory.
 4. Identifying potential ingredient shortages.
 5. Generating station-wise kitchen preparation lists.
+6. Supporting human-reviewed kitchen preparation decisions.
 
-## 8. Reproducibility
+## 9. Reproducibility
 
-The generator uses fixed seeds for Faker and Python random data generation. Sales dates are calculated relative to the date when the script runs. LLM-generated scenarios are optional and may vary between executions.
+The Python data generator uses fixed seeds for Faker and Python random generation.
 
-**Project:** RES-14 – Kitchen Prep Forecast Agent  
-**Data type:** Synthetic data  
+Sales dates are calculated relative to the date when the generator runs.
+
+LLM-generated scenarios are optional and may vary between executions depending on the model response and API configuration.
+
+## 10. Project Information
+
+**Project:** RES-14 – Kitchen Prep Forecast Agent
+**Data type:** Synthetic restaurant operational data
+**Regional context:** Hyderabad, India
 **Currency:** Indian Rupees (INR)
+**Storage format:** JSON
