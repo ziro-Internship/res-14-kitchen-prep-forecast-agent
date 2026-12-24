@@ -1,0 +1,18 @@
+﻿[
+  {
+    "event_id": "EVT001",
+    "event_name": "Christmas Eve",
+    "event_date": "2026-12-24",
+    "event_type": "Festival",
+    "expected_demand_impact": "HIGH",
+    "notes": "Potential increase in restaurant orders."
+  },
+  {
+    "event_id": "EVT002",
+    "event_name": "New Year Celebration",
+    "event_date": "2026-12-31",
+    "event_type": "Holiday",
+    "expected_demand_impact": "HIGH",
+    "notes": "Potential increase in group dining and special orders."
+  }
+]
