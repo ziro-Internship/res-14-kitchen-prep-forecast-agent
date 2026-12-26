@@ -1,0 +1,122 @@
+
+from pathlib import Path
+from fastapi.responses import FileResponse
+app = FastAPI(title="Agent API")
+@app.get("/")
+def home():
+    return FileResponse(Path(__file__).with_name("webchat.html"))
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Prep Forecast Agent</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            max-width: 750px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        h2 { color: #1f2937; }
+        #messages {
+            background: white;
+            padding: 18px;
+            min-height: 300px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            white-space: pre-wrap;
+        }
+        input {
+            width: 68%;
+            padding: 12px;
+        }
+        button {
+            padding: 12px 16px;
+            cursor: pointer;
+            margin: 4px;
+        }
+        #approval { margin-top: 15px; }
+    </style>
+</head>
+<body>
+    <h2>🍽️ Kitchen Prep Forecast Agent</h2>
+    <p>Ask about tomorrow's demand, ingredients and kitchen preparation.</p>
+
+    <div id="messages">Welcome, Chef! How can I help you?</div>
+
+    <input id="message" placeholder="Type your message..." />
+    <button onclick="sendMessage()">Send</button>
+
+    <div id="approval"></div>
+
+    <script>
+        const threadId = "web-chef-" + Date.now();
+
+        async function sendMessage() {
+            const input = document.getElementById("message");
+            const message = input.value.trim();
+            if (!message) return;
+
+            const messages = document.getElementById("messages");
+            const approval = document.getElementById("approval");
+
+            messages.textContent += "\n\nYou: " + message;
+            input.value = "";
+            approval.innerHTML = "";
+
+            try {
+                const response = await fetch("/chat", {
+                    method: "POST",
+                    headers: {"Content-Type": "application/json"},
+                    body: JSON.stringify({
+                        thread_id: threadId,
+                        message: message
+                    })
+                });
+
+                const data = await response.json();
+                messages.textContent += "\n\nAgent: " + (data.reply || "Approval required.");
+
+                if (data.pending_action) {
+                    approval.innerHTML =
+                        "<p>Approval required for: <b>" +
+                        data.pending_action.name +
+                        "</b></p>" +
+                        '<button onclick="approveAction(true)">Approve</button>' +
+                        '<button onclick="approveAction(false)">Reject</button>';
+                }
+            } catch (error) {
+                messages.textContent += "\n\nError: " + error.message;
+            }
+        }
+
+        async function approveAction(approve) {
+            const messages = document.getElementById("messages");
+            const approval = document.getElementById("approval");
+
+            try {
+                const response = await fetch("/approve", {
+                    method: "POST",
+                    headers: {"Content-Type": "application/json"},
+                    body: JSON.stringify({
+                        thread_id: threadId,
+                        approve: approve
+                    })
+                });
+
+                const data = await response.json();
+                messages.textContent += "\n\n" + (approve ? "Approval result: " : "Decision: ") + data.reply;
+                approval.innerHTML = "";
+            } catch (error) {
+                messages.textContent += "\n\nError: " + error.message;
+            }
+        }
+
+        document.getElementById("message").addEventListener("keydown", function(event) {
+            if (event.key === "Enter") sendMessage();
+        });
+    </script>
+</body>
+</html>

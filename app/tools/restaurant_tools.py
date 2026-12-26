@@ -4,6 +4,8 @@
 import json
 from collections import defaultdict
 from pathlib import Path
+from datetime import date, timedelta
+from app.tools.example_tool import send_message
 
 from langchain_core.tools import tool
 
@@ -16,7 +18,7 @@ def load_data(filename):
     if not path.exists():
         raise FileNotFoundError(f"Dataset not found: {filename}")
 
-    return json.loads(path.read_text(encoding="utf-8"))
+    return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
 @tool
@@ -161,4 +163,46 @@ def create_purchase_request() -> str:
         "items": purchase_items,
         "message": "Demo only. No real purchase has been made."
     }, indent=2)
+@tool
+def get_calendar_signals(days_ahead: int = 30) -> str:
+    """Get upcoming calendar events and their expected restaurant demand impact."""
+    if days_ahead < 0:
+        raise ValueError("days_ahead cannot be negative")
 
+    events = load_data("calendar_events.json")
+
+    today = date.today()
+    end_date = today + timedelta(days=days_ahead)
+
+    signals = []
+
+    for event in events:
+        event_date = date.fromisoformat(event["event_date"])
+
+        if today <= event_date <= end_date:
+            signals.append({
+                "event_name": event["event_name"],
+                "event_date": event["event_date"],
+                "event_type": event["event_type"],
+                "expected_demand_impact": event["expected_demand_impact"],
+                "notes": event["notes"],
+            })
+
+    signals.sort(key=lambda item: item["event_date"])
+
+    return json.dumps(signals, indent=2)
+
+
+@tool
+def send_kitchen_message(to: str, text: str) -> str:
+    """Prepare a demo kitchen message. Requires human approval."""
+    if not to.strip():
+        raise ValueError("Recipient cannot be empty")
+
+    if not text.strip():
+        raise ValueError("Message cannot be empty")
+
+    return send_message.invoke({
+        "to": to,
+        "text": text,
+    })

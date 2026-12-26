@@ -6,8 +6,16 @@ from pydantic import BaseModel, Field
 
 from app.graph import build_graph
 
+from pathlib import Path
+from fastapi.responses import FileResponse
+
 load_dotenv()
 app = FastAPI(title="Agent API")
+
+
+@app.get("/")
+def home():
+    return FileResponse(Path(__file__).with_name("webchat.html"))
 graph = build_graph()
 
 
