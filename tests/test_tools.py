@@ -127,3 +127,48 @@ def test_send_kitchen_message_rejects_empty_text():
             "to": "Head Chef",
             "text": " ",
         })
+from unittest.mock import patch
+
+
+def test_load_data_missing_file():
+    from app.tools.restaurant_tools import load_data
+
+    with pytest.raises(FileNotFoundError):
+        load_data("missing_file.json")
+
+
+def test_load_data_invalid_json():
+    from app.tools.restaurant_tools import load_data
+
+    with patch("app.tools.restaurant_tools.Path.read_text",
+               return_value="{invalid json"):
+        with pytest.raises(json.JSONDecodeError):
+            load_data("sales.json")
+
+
+def test_calendar_signals_zero_days():
+    result = json.loads(get_calendar_signals.invoke({"days_ahead": 0}))
+
+    assert isinstance(result, list)
+    assert all(event["event_date"] == __import__("datetime").date.today().isoformat()
+               for event in result)
+
+
+def test_send_kitchen_message_rejects_empty_values():
+    with pytest.raises(ValueError):
+        send_kitchen_message.invoke({"to": "", "text": ""})
+
+
+def test_forecast_demand_returns_json():
+    result = forecast_demand.invoke({})
+
+    assert isinstance(json.loads(result), list)
+
+
+def test_prep_list_contains_valid_quantities():
+    prep_list = json.loads(generate_prep_list.invoke({}))
+
+    for dishes in prep_list.values():
+        for dish in dishes:
+            assert isinstance(dish["forecast_quantity"], int)
+            assert dish["forecast_quantity"] >= 0
