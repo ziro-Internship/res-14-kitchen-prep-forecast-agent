@@ -1,5 +1,4 @@
-
-"""Picks the language model for the Kitchen Prep Forecast Agent."""
+﻿"""Picks the language model for the Kitchen Prep Forecast Agent."""
 
 import os
 import re
@@ -26,15 +25,9 @@ class OfflineLLM:
     def invoke(self, messages: list[BaseMessage]) -> AIMessage:
         last = messages[-1]
 
-        # Handle tool results
         if isinstance(last, ToolMessage):
-            if last.name == "lookup_record":
-                return AIMessage(
-                    content=f"Here is what I found: {last.content}"
-                )
-
-            if last.name == "send_message":
-                return AIMessage(content=last.content)
+            if last.name in ("lookup_record", "send_message", "send_kitchen_message"):
+                return AIMessage(content=f"Here is the result: {last.content}")
 
             return AIMessage(
                 content=f"Here is your restaurant report:\n{last.content}"
@@ -45,8 +38,8 @@ class OfflineLLM:
         )
         original_text = str(original_text).strip()
         text = original_text.lower()
-        
-        # Purchase request (must be checked before inventory keywords)
+
+        # 1. Purchase requests
         if any(word in text for word in [
             "purchase request",
             "create purchase",
@@ -55,8 +48,60 @@ class OfflineLLM:
         ]):
             return _call("create_purchase_request", {})
 
+        # 2. Kitchen messages - check before inventory keywords
+        if any(word in text for word in [
+            "kitchen message",
+            "kitchen team",
+            "head chef",
+            "message the chef",
+            "message kitchen",
+        ]) and any(word in text for word in ["send", "message", "reminder"]):
+            recipient = "Kitchen Team"
+            if "head chef" in text:
+                recipient = "Head Chef"
 
-        # 1. Station-wise kitchen preparation list
+            return _call(
+                "send_kitchen_message",
+                {
+                    "to": recipient,
+                    "text": original_text,
+                },
+            )
+
+        # 3. General messages and reminders
+        if any(word in text for word in ["send", "message", "reminder"]):
+            match = re.search(
+                r"send\s+(\w+)(?:\s+a\s+message)?(?:\s+saying|\s+that|:|,|\s+about)?\s*(.*)",
+                original_text,
+                re.I,
+            )
+
+            recipient = "Manager"
+            if match:
+                recipient = match.group(1)
+                message_text = match.group(2).strip()
+            else:
+                message_text = original_text
+
+            if not message_text:
+                message_text = original_text
+
+            return _call(
+                "send_message",
+                {"to": recipient, "text": message_text},
+            )
+
+        # 4. Calendar events
+        if any(word in text for word in [
+            "calendar",
+            "upcoming event",
+            "upcoming events",
+            "restaurant events",
+            "events affecting demand",
+        ]):
+            return _call("get_calendar_signals", {"days_ahead": 30})
+
+        # 5. Station-wise preparation list
         if any(word in text for word in [
             "prep list",
             "preparation list",
@@ -66,16 +111,19 @@ class OfflineLLM:
         ]):
             return _call("generate_prep_list", {})
 
-        # 2. Inventory and stock checking
+        # 6. Inventory and shortages
         if any(word in text for word in [
             "inventory",
             "stock",
             "shortage",
+            "shortages",
+            "running short",
+            "out of stock",
             "available ingredients",
         ]):
             return _call("check_inventory", {})
 
-        # 3. Ingredient calculation
+        # 7. Ingredient calculation
         if any(word in text for word in [
             "ingredient",
             "ingredients",
@@ -84,17 +132,18 @@ class OfflineLLM:
         ]):
             return _call("calculate_ingredients", {})
 
-        # 4. Demand forecasting
+        # 8. Demand forecasting
         if any(word in text for word in [
             "forecast",
             "demand",
             "tomorrow's sales",
             "tomorrow sales",
             "dish sales",
+            "predict",
         ]):
             return _call("forecast_demand", {})
 
-        # 5. Existing record lookup tool
+        # 9. Record lookup
         found = re.search(
             r"(?:find|look ?up|search)\s+(.+)",
             original_text,
@@ -107,23 +156,6 @@ class OfflineLLM:
                 {"query": found.group(1).strip(" .?!")},
             )
 
-        # 6. Existing message tool
-        sent = re.search(
-            r"(?:send|message)\s+(\w+)\s*[:,-]\s*(.+)",
-            original_text,
-            re.I,
-        )
-
-        if sent:
-            return _call(
-                "send_message",
-                {
-                    "to": sent.group(1),
-                    "text": sent.group(2).strip(),
-                },
-            )
-
-        # 7. Default response
         return AIMessage(
             content=(
                 "Welcome to the Kitchen Prep Forecast Agent!\n\n"
@@ -132,12 +164,14 @@ class OfflineLLM:
                 "2. Calculate required ingredients.\n"
                 "3. Check inventory shortages.\n"
                 "4. Generate a station-wise prep list.\n"
+                "5. Check upcoming calendar events.\n"
+                "6. Request a message or purchase request (approval required).\n"
             )
         )
 
 
 def _call(name: str, args: dict) -> AIMessage:
-    """Create a tool call for the LangGraph agent."""
+    """Create a tool call for LangGraph."""
 
     return AIMessage(
         content="",
@@ -152,7 +186,7 @@ def _call(name: str, args: dict) -> AIMessage:
 
 
 def get_llm():
-    """Load the configured LLM or use OfflineLLM."""
+    """Load the configured language model or use OfflineLLM."""
 
     model = os.getenv("LLM_MODEL", "").strip()
 

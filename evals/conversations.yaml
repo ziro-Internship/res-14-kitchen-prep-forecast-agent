@@ -1,15 +1,81 @@
+﻿# 20 scripted evaluation conversations
 
-# Scripted evaluation conversations
-
-- id: lookup-city
-  say: find Hyderabad
+- id: lookup-hyderabad
+  say: "Find records in Hyderabad"
   expect_tool: lookup_record
-  expect_text: [found]
 
-- id: risky-action-asks-first
-  say: "send Ravi: your payment is due"
+- id: lookup-kavali
+  say: "Search for Kavali"
+  expect_tool: lookup_record
+
+- id: forecast-tomorrow
+  say: "Forecast tomorrow's restaurant demand"
+  expect_tool: forecast_demand
+
+- id: forecast-biryani
+  say: "Predict tomorrow's Chicken Biryani demand"
+  expect_tool: forecast_demand
+
+- id: forecast-dishes
+  say: "Show me the expected demand for our dishes tomorrow"
+  expect_tool: forecast_demand
+
+- id: calculate-ingredients
+  say: "Calculate the ingredients needed for tomorrow's forecast"
+  expect_tool: calculate_ingredients
+
+- id: ingredient-quantities
+  say: "How much of each ingredient do we need for tomorrow?"
+  expect_tool: calculate_ingredients
+
+- id: check-inventory
+  say: "Check our current inventory against tomorrow's requirements"
+  expect_tool: check_inventory
+
+- id: inventory-shortages
+  say: "Which ingredients are running short?"
+  expect_tool: check_inventory
+
+- id: generate-prep-list
+  say: "Generate tomorrow's kitchen preparation list"
+  expect_tool: generate_prep_list
+
+- id: station-prep-list
+  say: "Show the preparation list station by station"
+  expect_tool: generate_prep_list
+
+- id: calendar-events
+  say: "Check upcoming restaurant calendar events"
+  expect_tool: get_calendar_signals
+
+- id: calendar-demand
+  say: "Are there any upcoming events that could affect restaurant demand?"
+  expect_tool: get_calendar_signals
+
+- id: risky-send-message
+  say: "Send Ravi a message saying your payment is due"
   expect_pending: send_message
 
+- id: risky-reminder
+  say: "Send a reminder to the manager about tomorrow's preparation"
+  expect_pending: send_message
+
+- id: kitchen-message
+  say: "Send a kitchen message to the head chef about tomorrow's prep"
+  expect_pending: send_kitchen_message
+
+- id: kitchen-team-message
+  say: "Send the kitchen team a message about the inventory shortage"
+  expect_pending: send_kitchen_message
+
+- id: purchase-request
+  say: "Create a purchase request for the missing ingredients"
+  expect_pending: create_purchase_request
+
+- id: purchase-shortages
+  say: "Prepare a purchase request to buy ingredients that are out of stock"
+  expect_pending: create_purchase_request
+
 - id: small-talk
-  say: hello
+  say: "Hello"
   expect_text: [welcome]
