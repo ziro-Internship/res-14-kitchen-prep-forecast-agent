@@ -1,22 +1,34 @@
-"""HTTP API for your agent (Day 12). Run: uvicorn app.api:app --reload"""
+
+"""HTTP API for the Kitchen Prep Forecast Agent."""
+
+from pathlib import Path
+
 from dotenv import load_dotenv
 from fastapi import FastAPI
+from fastapi.responses import FileResponse
 from langchain_core.messages import HumanMessage
 from pydantic import BaseModel, Field
 
 from app.graph import build_graph
+from app.tracing import get_langfuse_handler
 
-from pathlib import Path
-from fastapi.responses import FileResponse
+load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
-load_dotenv()
 app = FastAPI(title="Agent API")
+graph = build_graph()
+langfuse_handler = get_langfuse_handler()
+
+
+def make_config(thread_id: str):
+    config = {"configurable": {"thread_id": thread_id}}
+    if langfuse_handler:
+        config["callbacks"] = [langfuse_handler]
+    return config
 
 
 @app.get("/")
 def home():
     return FileResponse(Path(__file__).with_name("webchat.html"))
-graph = build_graph()
 
 
 class ChatIn(BaseModel):
@@ -36,17 +48,28 @@ def health():
 
 @app.post("/chat")
 def chat(body: ChatIn):
-    out = graph.invoke({"messages": [HumanMessage(content=body.message)]}, {"configurable": {"thread_id": body.thread_id}})
-    return {"reply": out["messages"][-1].content, "pending_action": out.get("pending_action")}
+    out = graph.invoke(
+        {"messages": [HumanMessage(content=body.message)]},
+        make_config(body.thread_id),
+    )
+    return {
+        "reply": out["messages"][-1].content,
+        "pending_action": out.get("pending_action"),
+    }
 
 
 @app.post("/approve")
 def approve(body: ApproveIn):
-    config = {"configurable": {"thread_id": body.thread_id}}
+    config = make_config(body.thread_id)
+
     if not body.approve:
         graph.update_state(config, {"pending_action": None})
         return {"reply": "Okay, I won't do that.", "pending_action": None}
-    # Run the waiting tool call, then let the agent answer.
+
     graph.update_state(config, {"approved": True}, as_node="agent")
     out = graph.invoke(None, config)
-    return {"reply": out["messages"][-1].content, "pending_action": out.get("pending_action")}
+
+    return {
+        "reply": out["messages"][-1].content,
+        "pending_action": out.get("pending_action"),
+    }

@@ -27,7 +27,7 @@ class OfflineLLM:
 
         if isinstance(last, ToolMessage):
             if last.name in ("lookup_record", "send_message", "send_kitchen_message"):
-                return AIMessage(content=f"Here is the result: {last.content}")
+               return AIMessage(content=f"Here is what I found: {last.content}")
 
             return AIMessage(
                 content=f"Here is your restaurant report:\n{last.content}"
