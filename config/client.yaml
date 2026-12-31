@@ -11,5 +11,5 @@ currency: INR
 # Actions that always need human approval
 needs_approval:
   - send_message
+  - send_kitchen_message
   - create_purchase_request
-  - update_inventory

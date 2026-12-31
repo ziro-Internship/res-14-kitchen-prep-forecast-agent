@@ -9,13 +9,17 @@ from fastapi.responses import FileResponse
 from langchain_core.messages import HumanMessage
 from pydantic import BaseModel, Field
 
+
 from app.graph import build_graph
 from app.tracing import get_langfuse_handler
+from app.client_config import load_client_config
 
 load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
-app = FastAPI(title="Agent API")
-graph = build_graph()
+client_config = load_client_config()
+
+app = FastAPI(title=f"{client_config['client_name']} Agent")
+graph = build_graph(client_config=client_config)
 langfuse_handler = get_langfuse_handler()
 
 

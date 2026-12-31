@@ -15,12 +15,15 @@ from langgraph.prebuilt import ToolNode
 
 from app.llm import get_llm
 from app.state import AgentState
-from app.tools import NEEDS_APPROVAL, TOOLS
+from app.tools import TOOLS
+from app.client_config import load_client_config
 
 SYSTEM_PROMPT = (Path(__file__).parent / "prompts" / "system.md").read_text(encoding="utf-8")
 
 
-def build_graph(llm=None, checkpointer=None):
+def build_graph(llm=None, checkpointer=None, client_config=None):
+    client_config = client_config or load_client_config()
+    needs_approval = set(client_config["needs_approval"])
     model = (llm or get_llm()).bind_tools(TOOLS)
 
     def agent(state: AgentState):
@@ -33,7 +36,7 @@ def build_graph(llm=None, checkpointer=None):
 
     def approval(state: AgentState):
         calls = state["messages"][-1].tool_calls
-        risky = [c for c in calls if c["name"] in NEEDS_APPROVAL]
+        risky = [c for c in calls if c["name"] in needs_approval]
         if risky and not state.get("approved"):
             return {"pending_action": risky[0]}
         return {"pending_action": None, "approved": False}
